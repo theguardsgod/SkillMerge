@@ -1,0 +1,20 @@
+# Secrets and local credentials
+master01.txt
+.env
+.env.*
+*.pem
+*.key
+
+# Agent / IDE caches
+.workbuddy/
+.vscode/
+.idea/
+
+# Python and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+lfs/
+.DS_Store
+Thumbs.db
