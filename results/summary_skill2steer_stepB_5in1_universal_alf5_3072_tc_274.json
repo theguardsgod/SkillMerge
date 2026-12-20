@@ -1,0 +1,67 @@
+﻿{
+    "run_tag":  "skill2steer_stepB_5in1_universal_alf5_3072_tc_274",
+    "mode":  "skill2steer_stepB_5in1_universal_alf5_3072_tc_274",
+    "in_context_skill":  false,
+    "enable_thinking":  true,
+    "thinking_closure":  true,
+    "history_length":  50,
+    "obs_max_chars":  0,
+    "max_steps":  50,
+    "max_new_tokens":  3072,
+    "wall_time_sec":  3778.0,
+    "overall":  {
+                    "sr":  0.8942,
+                    "won":  245,
+                    "count":  274
+                },
+    "by_split":  {
+                     "seen":  {
+                                  "sr":  0.8429,
+                                  "won":  118,
+                                  "count":  140
+                              },
+                     "unseen":  {
+                                    "sr":  0.9478,
+                                    "won":  127,
+                                    "count":  134
+                                }
+                 },
+    "by_category":  {
+                        "pick_and_place":  {
+                                               "sr":  0.9831,
+                                               "won":  58,
+                                               "count":  59
+                                           },
+                        "look_at_obj_in_light":  {
+                                                     "sr":  1.0,
+                                                     "won":  31,
+                                                     "count":  31
+                                                 },
+                        "clean":  {
+                                      "sr":  0.8966,
+                                      "won":  52,
+                                      "count":  58
+                                  },
+                        "heat":  {
+                                     "sr":  0.7692,
+                                     "won":  30,
+                                     "count":  39
+                                 },
+                        "cool":  {
+                                     "sr":  0.7391,
+                                     "won":  34,
+                                     "count":  46
+                                 },
+                        "pick_two_and_place":  {
+                                                   "sr":  0.9756,
+                                                   "won":  40,
+                                                   "count":  41
+                                               }
+                    },
+    "behaviour":  {
+                      "mean_steps":  19.94,
+                      "mean_nothing_happens":  0.84,
+                      "invalid_tag_rate":  0.0315,
+                      "mean_chars_per_step":  2429.9
+                  }
+}

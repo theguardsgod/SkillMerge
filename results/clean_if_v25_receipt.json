@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-12-20 04:29:07 UTC",
+  "skill": "ifeval_clean_v25",
+  "method": "strict_official_syntax_filter + thinking_to_nonthinking_self_distillation + best_of_n_rejection_sampling",
+  "source": "allenai/tulu-3-sft-personas-instruction-following",
+  "source_sha256": "19a16c5f1649d367f69899b3cfadbbeb5ffef91f24e20c6617588bdd87cd3e60",
+  "zero_test_overlap_verified": true,
+  "zero_think_tag_leak_verified": true,
+  "strict_checker_pass_rate": 1.0,
+  "thinking_total_targets": 1627,
+  "thinking_recovered_valid": 178,
+  "thinking_recovery_rate": 0.1094,
+  "selected_total": 4000,
+  "selected_train": 3800,
+  "selected_val": 200,
+  "selected_by_source": {
+    "thinking_recovery": 178,
+    "hard_recovery_best_of_n": 954,
+    "greedy_pass": 2868
+  },
+  "hard_recovery_total_count": 1132,
+  "hard_recovery_total_frac": 0.283,
+  "selected_by_constraint_count": {
+    "1": 1902,
+    "2": 1592,
+    "3": 506
+  },
+  "selected_by_constraint_type": {
+    "include keywords": 703,
+    "give two responses": 491,
+    "response language": 463,
+    "punctuation:use no comma": 408,
+    "case:in english and lowercase": 406,
+    "keywords:exclude words": 379,
+    "format:use json format": 337,
+    "content:number of placeholders": 321,
+    "length constraints:number of sentences": 319,
+    "length constraints:number of paragraphs": 314,
+    "keywords:frequency": 309,
+    "in english and capital": 271,
+    "format:number of highlighted sections": 245,
+    "length constraints:number of words": 228,
+    "keywords:letter frequency": 204,
+    "case: frequency of capital words": 199,
+    "format:number of bullet lists": 184,
+    "format:title": 164,
+    "use quotation": 161,
+    "content:include a postscript": 152,
+    "specific ending": 135,
+    "format:number of sections": 122,
+    "length constraints:first word of the nth paragraph": 76,
+    "repeat the prompt": 13
+  },
+  "base_nll_300_random_v25": {
+    "n_examples": 300,
+    "total_tokens": 97811,
+    "token_weighted_nll": 0.478,
+    "example_mean_nll": 0.4942,
+    "example_median_nll": 0.4663,
+    "example_p90_nll": 0.6906
+  },
+  "base_nll_150_thinking_recovery": {
+    "n_examples": 150,
+    "total_tokens": 104809,
+    "token_weighted_nll": 0.7615,
+    "example_mean_nll": 0.9415,
+    "example_median_nll": 0.8489,
+    "example_p90_nll": 1.4738
+  },
+  "elapsed_s": 124.9,
+  "train": {
+    "rows": 3800,
+    "groups": 3800,
+    "sha256": "bafd125f41b915659f40c6761a94a347147ad040a33d259a5c7dbd81430cbc0a"
+  },
+  "validation": {
+    "rows": 200,
+    "groups": 200,
+    "sha256": "cc362ae440c0dbd9641b2a691944278062993da8127aed0d7e95cb874fe9ee59"
+  }
+}

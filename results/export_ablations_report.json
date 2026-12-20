@@ -1,0 +1,22 @@
+﻿{
+    "svd_sv_r16_sum":  {
+                           "modules":  248,
+                           "mean_eff_rank":  6.091,
+                           "total_frob_sq":  211.3898,
+                           "retained_frac_r16":  0.978669,
+                           "eloss_frac_r16":  0.021331,
+                           "retained_frac_r8":  0.925438,
+                           "eloss_frac_r8":  0.074562
+                       },
+    "svd_opcm_s0":  {
+                        "modules":  248,
+                        "mean_eff_rank":  7.986,
+                        "total_frob_sq":  54.6919,
+                        "retained_frac_r16":  0.985426,
+                        "eloss_frac_r16":  0.014574,
+                        "retained_frac_r8":  0.861358,
+                        "eloss_frac_r8":  0.138642
+                    },
+    "diag_core_r16_pnothink_energy_removed_frac":  0.028501,
+    "elapsed_s":  23.3
+}

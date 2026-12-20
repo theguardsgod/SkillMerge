@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-19 15:07:53 UTC",
+  "skill": "ifeval_clean_v2",
+  "method": "strict_official_syntax_filter + on_policy_qwen35_4b_best_of_n_rejection_sampling",
+  "source": "allenai/tulu-3-sft-personas-instruction-following",
+  "source_sha256": "19a16c5f1649d367f69899b3cfadbbeb5ffef91f24e20c6617588bdd87cd3e60",
+  "zero_test_overlap_verified": true,
+  "strict_checker_pass_rate": 1.0,
+  "dropped_refusal_responses": 28,
+  "dropped_reverify_borderline": 20,
+  "total_rolled_out": 9146,
+  "total_usable_strict_verified": 7519,
+  "selected_total": 4000,
+  "selected_train": 3800,
+  "selected_val": 200,
+  "selected_by_source": {
+    "hard_recovery_best_of_n": 954,
+    "greedy_pass": 3046
+  },
+  "selected_by_constraint_count": {
+    "1": 1955,
+    "2": 1560,
+    "3": 485
+  },
+  "selected_orig_tulu_strict_pass_rate": 0.7495,
+  "selected_by_constraint_type": {
+    "include keywords": 692,
+    "response language": 448,
+    "format:title": 428,
+    "punctuation:use no comma": 402,
+    "case:in english and lowercase": 401,
+    "give two responses": 376,
+    "keywords:exclude words": 367,
+    "length constraints:number of sentences": 307,
+    "keywords:frequency": 307,
+    "content:number of placeholders": 299,
+    "length constraints:number of paragraphs": 295,
+    "in english and capital": 258,
+    "format:use json format": 234,
+    "format:number of highlighted sections": 232,
+    "length constraints:number of words": 222,
+    "keywords:letter frequency": 204,
+    "case: frequency of capital words": 199,
+    "format:number of bullet lists": 179,
+    "use quotation": 159,
+    "format:number of sections": 155,
+    "content:include a postscript": 149,
+    "specific ending": 132,
+    "length constraints:first word of the nth paragraph": 72,
+    "repeat the prompt": 13
+  },
+  "base_nll_300_cleaned": {
+    "n_examples": 300,
+    "total_tokens": 79225,
+    "token_weighted_nll": 0.6488,
+    "example_mean_nll": 0.6582,
+    "example_median_nll": 0.6226,
+    "example_p90_nll": 0.8902
+  },
+  "elapsed_s": 107.6,
+  "train": {
+    "rows": 3800,
+    "groups": 3800,
+    "sha256": "baba3f9ad211ec1d9230e5af257d1fd5a74e8e41cb07b976350651ee1c7b7f78"
+  },
+  "validation": {
+    "rows": 200,
+    "groups": 200,
+    "sha256": "f0f135236c59f6879b5119e05cad924b87a4707d7a3c3052a3d07f2e2c328a32"
+  }
+}

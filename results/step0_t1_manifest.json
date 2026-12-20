@@ -1,0 +1,707 @@
+{
+  "exported_count": 41,
+  "reused_count": 3,
+  "total_subsets": 44,
+  "entries": {
+    "base_4b": {
+      "group": "base",
+      "rule": "base",
+      "subset_code": "",
+      "skills": [],
+      "reused": true,
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/base_4b"
+    },
+    "step0_sft_single_Q": {
+      "group": "sft",
+      "rule": "single",
+      "subset_code": "Q",
+      "skills": [
+        "squad"
+      ],
+      "reused": true,
+      "source_tag": "single_squad_s0",
+      "adapter_dir": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/squad/seed0",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/single_squad_s0"
+    },
+    "step0_sft_single_S": {
+      "group": "sft",
+      "rule": "single",
+      "subset_code": "S",
+      "skills": [
+        "safety"
+      ],
+      "reused": true,
+      "source_tag": "single_safety_s0",
+      "adapter_dir": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/safety/seed0",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/single_safety_s0"
+    },
+    "step0_sft_single_T": {
+      "group": "sft",
+      "rule": "single",
+      "subset_code": "T",
+      "skills": [
+        "tool_calling"
+      ],
+      "reused": true,
+      "source_tag": "single_tool_s0",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/qwen35_4b/tool_calling/seed0",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/single_tool_s0"
+    },
+    "step0_sft_single_I": {
+      "group": "sft",
+      "rule": "single",
+      "subset_code": "I",
+      "skills": [
+        "ifeval"
+      ],
+      "reused": true,
+      "source_tag": "single_ifeval_s0",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/qwen35_4b/ifeval/seed0",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/single_ifeval_s0"
+    },
+    "step0_r2a_single_Q": {
+      "group": "r2a",
+      "rule": "single",
+      "subset_code": "Q",
+      "skills": [
+        "squad"
+      ],
+      "reused": true,
+      "source_tag": "r2a_opfrob_ma_single_squad",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_squad",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/r2a_opfrob_ma_single_squad"
+    },
+    "step0_r2a_single_S": {
+      "group": "r2a",
+      "rule": "single",
+      "subset_code": "S",
+      "skills": [
+        "safety"
+      ],
+      "reused": true,
+      "source_tag": "r2a_opfrob_ma_single_safety",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_safety",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/r2a_opfrob_ma_single_safety"
+    },
+    "step0_r2a_single_T": {
+      "group": "r2a",
+      "rule": "single",
+      "subset_code": "T",
+      "skills": [
+        "tool_calling"
+      ],
+      "reused": true,
+      "source_tag": "r2a_opfrob_ma_single_tool_calling",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_tool_calling",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/r2a_opfrob_ma_single_tool_calling"
+    },
+    "step0_r2a_single_I": {
+      "group": "r2a",
+      "rule": "single",
+      "subset_code": "I",
+      "skills": [
+        "ifeval"
+      ],
+      "reused": true,
+      "source_tag": "r2a_opfrob_ma_single_ifeval",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_ifeval",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/r2a_opfrob_ma_single_ifeval"
+    },
+    "step0_sft_sum_QS": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QS",
+      "skills": [
+        "squad",
+        "safety"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_QS",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_QS",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_QS"
+    },
+    "step0_sft_sum_QT": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QT",
+      "skills": [
+        "squad",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_QT",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_QT",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_QT"
+    },
+    "step0_sft_sum_QI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QI",
+      "skills": [
+        "squad",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_QI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_QI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_QI"
+    },
+    "step0_sft_sum_ST": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "ST",
+      "skills": [
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_ST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_ST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_ST"
+    },
+    "step0_sft_sum_SI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "SI",
+      "skills": [
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_SI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_SI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_SI"
+    },
+    "step0_sft_sum_TI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "TI",
+      "skills": [
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_TI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_TI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_TI"
+    },
+    "step0_sft_sum_QST": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QST",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_QST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_QST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_QST"
+    },
+    "step0_sft_sum_QSI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QSI",
+      "skills": [
+        "squad",
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_QSI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_QSI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_QSI"
+    },
+    "step0_sft_sum_QTI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QTI",
+      "skills": [
+        "squad",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_QTI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_QTI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_QTI"
+    },
+    "step0_sft_sum_STI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "STI",
+      "skills": [
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_sum_STI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_sum_STI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_sum_STI"
+    },
+    "step0_sft_sum_QSTI": {
+      "group": "sft",
+      "rule": "sum",
+      "subset_code": "QSTI",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": true,
+      "source_tag": "sum_4skill_s0",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/sum_4skill_s0",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/sum_4skill_s0"
+    },
+    "step0_sft_avg_QS": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QS",
+      "skills": [
+        "squad",
+        "safety"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_QS",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_QS",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_QS"
+    },
+    "step0_sft_avg_QT": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QT",
+      "skills": [
+        "squad",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_QT",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_QT",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_QT"
+    },
+    "step0_sft_avg_QI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QI",
+      "skills": [
+        "squad",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_QI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_QI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_QI"
+    },
+    "step0_sft_avg_ST": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "ST",
+      "skills": [
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_ST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_ST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_ST"
+    },
+    "step0_sft_avg_SI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "SI",
+      "skills": [
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_SI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_SI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_SI"
+    },
+    "step0_sft_avg_TI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "TI",
+      "skills": [
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_TI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_TI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_TI"
+    },
+    "step0_sft_avg_QST": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QST",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_QST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_QST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_QST"
+    },
+    "step0_sft_avg_QSI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QSI",
+      "skills": [
+        "squad",
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_QSI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_QSI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_QSI"
+    },
+    "step0_sft_avg_QTI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QTI",
+      "skills": [
+        "squad",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_QTI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_QTI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_QTI"
+    },
+    "step0_sft_avg_STI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "STI",
+      "skills": [
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_sft_avg_STI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_sft_avg_STI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_sft_avg_STI"
+    },
+    "step0_sft_avg_QSTI": {
+      "group": "sft",
+      "rule": "avg",
+      "subset_code": "QSTI",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": true,
+      "source_tag": "avg_4skill_s0",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/avg_4skill_s0",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/avg_4skill_s0"
+    },
+    "step0_r2a_sum_QS": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QS",
+      "skills": [
+        "squad",
+        "safety"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QS",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QS",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QS"
+    },
+    "step0_r2a_sum_QT": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QT",
+      "skills": [
+        "squad",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QT",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QT",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QT"
+    },
+    "step0_r2a_sum_QI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QI",
+      "skills": [
+        "squad",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QI"
+    },
+    "step0_r2a_sum_ST": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "ST",
+      "skills": [
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_ST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_ST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_ST"
+    },
+    "step0_r2a_sum_SI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "SI",
+      "skills": [
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_SI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_SI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_SI"
+    },
+    "step0_r2a_sum_TI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "TI",
+      "skills": [
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_TI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_TI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_TI"
+    },
+    "step0_r2a_sum_QST": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QST",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QST"
+    },
+    "step0_r2a_sum_QSI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QSI",
+      "skills": [
+        "squad",
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QSI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QSI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QSI"
+    },
+    "step0_r2a_sum_QTI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QTI",
+      "skills": [
+        "squad",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QTI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QTI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QTI"
+    },
+    "step0_r2a_sum_STI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "STI",
+      "skills": [
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_STI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_STI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_STI"
+    },
+    "step0_r2a_sum_QSTI": {
+      "group": "r2a",
+      "rule": "sum",
+      "subset_code": "QSTI",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_sum_QSTI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_sum_QSTI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_sum_QSTI"
+    },
+    "step0_r2a_avg_QS": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QS",
+      "skills": [
+        "squad",
+        "safety"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_QS",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_QS",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_QS"
+    },
+    "step0_r2a_avg_QT": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QT",
+      "skills": [
+        "squad",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_QT",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_QT",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_QT"
+    },
+    "step0_r2a_avg_QI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QI",
+      "skills": [
+        "squad",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_QI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_QI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_QI"
+    },
+    "step0_r2a_avg_ST": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "ST",
+      "skills": [
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_ST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_ST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_ST"
+    },
+    "step0_r2a_avg_SI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "SI",
+      "skills": [
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_SI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_SI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_SI"
+    },
+    "step0_r2a_avg_TI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "TI",
+      "skills": [
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_TI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_TI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_TI"
+    },
+    "step0_r2a_avg_QST": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QST",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_QST",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_QST",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_QST"
+    },
+    "step0_r2a_avg_QSI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QSI",
+      "skills": [
+        "squad",
+        "safety",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_QSI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_QSI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_QSI"
+    },
+    "step0_r2a_avg_QTI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QTI",
+      "skills": [
+        "squad",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_QTI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_QTI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_QTI"
+    },
+    "step0_r2a_avg_STI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "STI",
+      "skills": [
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": false,
+      "source_tag": "step0_r2a_avg_STI",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/adapters/step0_r2a_avg_STI",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/results/step0_r2a_avg_STI"
+    },
+    "step0_r2a_avg_QSTI": {
+      "group": "r2a",
+      "rule": "avg",
+      "subset_code": "QSTI",
+      "skills": [
+        "squad",
+        "safety",
+        "tool_calling",
+        "ifeval"
+      ],
+      "reused": true,
+      "source_tag": "r2a_opfrob_ma_opsum_r32",
+      "adapter_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_opsum_r32",
+      "result_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/results/r2a_opfrob_ma_opsum_r32"
+    }
+  }
+}

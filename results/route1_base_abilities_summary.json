@@ -1,0 +1,330 @@
+{
+    "updated_at":  "2026-12-14T00:10:39+08:00",
+    "protocol":  "Qwen3.5-9B | SkillVec Base-Ability Preservation (MGSM 250 + Global-MMLU-Lite 400 + MMLU-Pro 1400) | enable_thinking=False, greedy, seed=300",
+    "models":  {
+                   "base_9b":  {
+                                   "tag":  "base_9b",
+                                   "mgsm":  {
+                                                "n":  250,
+                                                "accuracy":  0.972,
+                                                "no_answer_prefix":  1,
+                                                "hit_max_tokens":  1,
+                                                "elapsed_s":  106.8
+                                            },
+                                   "global_mmlu":  {
+                                                       "n":  400,
+                                                       "accuracy":  0.8625,
+                                                       "accuracy_CA":  0.885,
+                                                       "accuracy_CS":  0.84,
+                                                       "no_answer":  0,
+                                                       "hit_max_tokens":  0,
+                                                       "elapsed_s":  83.6
+                                                   },
+                                   "mmlu_pro":  {
+                                                    "n":  1400,
+                                                    "accuracy":  0.7842857142857143,
+                                                    "no_answer":  0,
+                                                    "hit_max_tokens":  36,
+                                                    "elapsed_s":  550.8
+                                                },
+                                   "mean_3bench":  0.8729285714285714
+                               },
+                   "ls_r2a_mcknots035":  {
+                                             "tag":  "ls_r2a_mcknots035",
+                                             "mgsm":  {
+                                                          "n":  250,
+                                                          "accuracy":  0.952,
+                                                          "no_answer_prefix":  0,
+                                                          "hit_max_tokens":  0,
+                                                          "elapsed_s":  84.3
+                                                      },
+                                             "global_mmlu":  {
+                                                                 "n":  400,
+                                                                 "accuracy":  0.8625,
+                                                                 "accuracy_CA":  0.89,
+                                                                 "accuracy_CS":  0.835,
+                                                                 "no_answer":  1,
+                                                                 "hit_max_tokens":  4,
+                                                                 "elapsed_s":  165.3
+                                                             },
+                                             "mmlu_pro":  {
+                                                              "n":  1400,
+                                                              "accuracy":  0.7714285714285715,
+                                                              "no_answer":  0,
+                                                              "hit_max_tokens":  47,
+                                                              "elapsed_s":  693.3
+                                                          },
+                                             "mean_3bench":  0.8619761904761906
+                                         },
+                   "ls_r1_opsum_r40":  {
+                                           "tag":  "ls_r1_opsum_r40",
+                                           "mgsm":  {
+                                                        "n":  250,
+                                                        "accuracy":  0.956,
+                                                        "no_answer_prefix":  0,
+                                                        "hit_max_tokens":  0,
+                                                        "elapsed_s":  127.4
+                                                    },
+                                           "global_mmlu":  {
+                                                               "n":  400,
+                                                               "accuracy":  0.8775,
+                                                               "accuracy_CA":  0.885,
+                                                               "accuracy_CS":  0.87,
+                                                               "no_answer":  1,
+                                                               "hit_max_tokens":  3,
+                                                               "elapsed_s":  164.4
+                                                           },
+                                           "mmlu_pro":  {
+                                                            "n":  1400,
+                                                            "accuracy":  0.7878571428571428,
+                                                            "no_answer":  0,
+                                                            "hit_max_tokens":  42,
+                                                            "elapsed_s":  626.2
+                                                        },
+                                           "mean_3bench":  0.8737857142857143
+                                       },
+                   "ps_r1_mcknots035":  {
+                                            "tag":  "ps_r1_mcknots035",
+                                            "mgsm":  {
+                                                         "n":  250,
+                                                         "accuracy":  0.964,
+                                                         "no_answer_prefix":  0,
+                                                         "hit_max_tokens":  0,
+                                                         "elapsed_s":  128.4
+                                                     },
+                                            "global_mmlu":  {
+                                                                "n":  400,
+                                                                "accuracy":  0.8825,
+                                                                "accuracy_CA":  0.91,
+                                                                "accuracy_CS":  0.855,
+                                                                "no_answer":  1,
+                                                                "hit_max_tokens":  3,
+                                                                "elapsed_s":  165.9
+                                                            },
+                                            "mmlu_pro":  {
+                                                             "n":  1400,
+                                                             "accuracy":  0.78,
+                                                             "no_answer":  0,
+                                                             "hit_max_tokens":  41,
+                                                             "elapsed_s":  698.4
+                                                         },
+                                            "mean_3bench":  0.8755000000000001
+                                        },
+                   "ps_r1_opsum_r8":  {
+                                          "tag":  "ps_r1_opsum_r8",
+                                          "mgsm":  {
+                                                       "n":  250,
+                                                       "accuracy":  0.976,
+                                                       "no_answer_prefix":  0,
+                                                       "hit_max_tokens":  1,
+                                                       "elapsed_s":  138.2
+                                                   },
+                                          "global_mmlu":  {
+                                                              "n":  400,
+                                                              "accuracy":  0.88,
+                                                              "accuracy_CA":  0.9,
+                                                              "accuracy_CS":  0.86,
+                                                              "no_answer":  0,
+                                                              "hit_max_tokens":  1,
+                                                              "elapsed_s":  159.4
+                                                          },
+                                          "mmlu_pro":  {
+                                                           "n":  1400,
+                                                           "accuracy":  0.7828571428571428,
+                                                           "no_answer":  1,
+                                                           "hit_max_tokens":  52,
+                                                           "elapsed_s":  681.2
+                                                       },
+                                          "mean_3bench":  0.8796190476190476
+                                      },
+                   "joint_sft_s0":  {
+                                        "tag":  "joint_sft_s0",
+                                        "mgsm":  {
+                                                     "n":  250,
+                                                     "accuracy":  0.964,
+                                                     "no_answer_prefix":  0,
+                                                     "hit_max_tokens":  0,
+                                                     "elapsed_s":  117.1
+                                                 },
+                                        "global_mmlu":  {
+                                                            "n":  400,
+                                                            "accuracy":  0.8775,
+                                                            "accuracy_CA":  0.91,
+                                                            "accuracy_CS":  0.845,
+                                                            "no_answer":  1,
+                                                            "hit_max_tokens":  1,
+                                                            "elapsed_s":  159.4
+                                                        },
+                                        "mmlu_pro":  {
+                                                         "n":  1400,
+                                                         "accuracy":  0.7814285714285715,
+                                                         "no_answer":  0,
+                                                         "hit_max_tokens":  36,
+                                                         "elapsed_s":  606.2
+                                                     },
+                                        "mean_3bench":  0.8743095238095239
+                                    },
+                   "sv_r16_sum_svd_r8":  {
+                                             "tag":  "sv_r16_sum_svd_r8",
+                                             "mgsm":  {
+                                                          "n":  250,
+                                                          "accuracy":  0.972,
+                                                          "no_answer_prefix":  0,
+                                                          "hit_max_tokens":  0,
+                                                          "elapsed_s":  137.2
+                                                      },
+                                             "global_mmlu":  {
+                                                                 "n":  400,
+                                                                 "accuracy":  0.8725,
+                                                                 "accuracy_CA":  0.905,
+                                                                 "accuracy_CS":  0.84,
+                                                                 "no_answer":  0,
+                                                                 "hit_max_tokens":  0,
+                                                                 "elapsed_s":  150.2
+                                                             },
+                                             "mmlu_pro":  {
+                                                              "n":  1400,
+                                                              "accuracy":  0.8085714285714286,
+                                                              "no_answer":  0,
+                                                              "hit_max_tokens":  32,
+                                                              "elapsed_s":  637.8
+                                                          },
+                                             "mean_3bench":  0.884357142857143
+                                         },
+                   "sv_r16_sum":  {
+                                      "tag":  "sv_r16_sum",
+                                      "mgsm":  {
+                                                   "n":  250,
+                                                   "accuracy":  0.976,
+                                                   "no_answer_prefix":  0,
+                                                   "hit_max_tokens":  2,
+                                                   "elapsed_s":  153.1
+                                               },
+                                      "global_mmlu":  {
+                                                          "n":  400,
+                                                          "accuracy":  0.87,
+                                                          "accuracy_CA":  0.905,
+                                                          "accuracy_CS":  0.835,
+                                                          "no_answer":  2,
+                                                          "hit_max_tokens":  2,
+                                                          "elapsed_s":  183.3
+                                                      },
+                                      "mmlu_pro":  {
+                                                       "n":  1400,
+                                                       "accuracy":  0.7892857142857143,
+                                                       "no_answer":  0,
+                                                       "hit_max_tokens":  34,
+                                                       "elapsed_s":  619.5
+                                                   },
+                                      "mean_3bench":  0.8784285714285714
+                                  },
+                   "sv_r16_qonly_sum":  {
+                                            "tag":  "sv_r16_qonly_sum",
+                                            "mgsm":  {
+                                                         "n":  250,
+                                                         "accuracy":  0.74,
+                                                         "no_answer_prefix":  59,
+                                                         "hit_max_tokens":  59,
+                                                         "elapsed_s":  248.0
+                                                     },
+                                            "global_mmlu":  {
+                                                                "n":  400,
+                                                                "accuracy":  0.405,
+                                                                "accuracy_CA":  0.375,
+                                                                "accuracy_CS":  0.435,
+                                                                "no_answer":  221,
+                                                                "hit_max_tokens":  221,
+                                                                "elapsed_s":  966.0
+                                                            },
+                                            "mmlu_pro":  {
+                                                             "n":  1400,
+                                                             "accuracy":  0.4164285714285714,
+                                                             "no_answer":  418,
+                                                             "hit_max_tokens":  870,
+                                                             "elapsed_s":  3905.8
+                                                         },
+                                            "mean_3bench":  0.5204761904761904
+                                        },
+                   "opcm_s0":  {
+                                   "tag":  "opcm_s0",
+                                   "mgsm":  {
+                                                "n":  250,
+                                                "accuracy":  0.964,
+                                                "no_answer_prefix":  0,
+                                                "hit_max_tokens":  0,
+                                                "elapsed_s":  59.5
+                                            },
+                                   "global_mmlu":  {
+                                                       "n":  400,
+                                                       "accuracy":  0.8775,
+                                                       "accuracy_CA":  0.91,
+                                                       "accuracy_CS":  0.845,
+                                                       "no_answer":  0,
+                                                       "hit_max_tokens":  0,
+                                                       "elapsed_s":  99.5
+                                                   },
+                                   "mmlu_pro":  {
+                                                    "n":  1400,
+                                                    "accuracy":  0.7907142857142857,
+                                                    "no_answer":  0,
+                                                    "hit_max_tokens":  41,
+                                                    "elapsed_s":  651.4
+                                                },
+                                   "mean_3bench":  0.8774047619047618
+                               },
+                   "sum_s0":  {
+                                  "tag":  "sum_s0",
+                                  "mgsm":  {
+                                               "n":  250,
+                                               "accuracy":  0.756,
+                                               "no_answer_prefix":  57,
+                                               "hit_max_tokens":  57,
+                                               "elapsed_s":  245.6
+                                           },
+                                  "global_mmlu":  {
+                                                      "n":  400,
+                                                      "accuracy":  0.3925,
+                                                      "accuracy_CA":  0.37,
+                                                      "accuracy_CS":  0.415,
+                                                      "no_answer":  226,
+                                                      "hit_max_tokens":  226,
+                                                      "elapsed_s":  973.3
+                                                  },
+                                  "mmlu_pro":  {
+                                                   "n":  1400,
+                                                   "accuracy":  0.43642857142857144,
+                                                   "no_answer":  396,
+                                                   "hit_max_tokens":  846,
+                                                   "elapsed_s":  3878.0
+                                               },
+                                  "mean_3bench":  0.5283095238095238
+                              },
+                   "ties_3s":  {
+                                   "tag":  "ties_3s",
+                                   "mgsm":  {
+                                                "n":  250,
+                                                "accuracy":  0.964,
+                                                "no_answer_prefix":  0,
+                                                "hit_max_tokens":  0,
+                                                "elapsed_s":  52.5
+                                            },
+                                   "global_mmlu":  {
+                                                       "n":  400,
+                                                       "accuracy":  0.8775,
+                                                       "accuracy_CA":  0.9,
+                                                       "accuracy_CS":  0.855,
+                                                       "no_answer":  0,
+                                                       "hit_max_tokens":  0,
+                                                       "elapsed_s":  107.9
+                                                   },
+                                   "mmlu_pro":  {
+                                                    "n":  1400,
+                                                    "accuracy":  0.7964285714285714,
+                                                    "no_answer":  0,
+                                                    "hit_max_tokens":  34,
+                                                    "elapsed_s":  471.3
+                                                },
+                                   "mean_3bench":  0.8793095238095238
+                               }
+               }
+}

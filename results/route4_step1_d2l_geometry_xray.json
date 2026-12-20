@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "ckpt_base_model_name": "Qwen/Qwen3-4B-Instruct-2507",
+    "lora_r": 8,
+    "lora_alpha": 45.254833995939045,
+    "target_modules": [
+      "down_proj"
+    ],
+    "use_bias": true,
+    "num_layers": 36,
+    "ctx_encoder_type": "per_layer_activations",
+    "quantize_ctx_encoder": true
+  },
+  "sdpa_selftest_max_abs_diff": 5.960464477539062e-07,
+  "skill_token_lengths_4": {
+    "squad": 286,
+    "safety": 319,
+    "tool_calling": 334,
+    "ifeval": 441
+  },
+  "concat2_token_length": 593,
+  "export_verification_max_abs_logit_diff": {
+    "d2l_zs_single_squad_r16": 0.390625,
+    "d2l_zs_native_concat_r24": 0.4375,
+    "bf16_hook_vs_peft_mean_abs_diff": 0.04785,
+    "bf16_hook_vs_peft_top1_match": true
+  },
+  "xray_2skill": {
+    "label": "d2l_zeroshot_2skill_squad_safety",
+    "skills": [
+      "squad",
+      "safety"
+    ],
+    "shared_bias_frob_norm": 122.7579,
+    "pure_ctx_delta_r8": {
+      "frob_norms": {
+        "squad": 87.6704,
+        "safety": 89.7199
+      },
+      "cosine_and_opspace": {
+        "mean_a_offdiag_cos": 0.861278,
+        "mean_b_offdiag_cos": 0.486772,
+        "max_a_offdiag_cos": 0.861278,
+        "max_b_offdiag_cos": 0.486772,
+        "pairs": {
+          "squad__vs__safety": {
+            "a_cos": 0.861278,
+            "b_cos": 0.486772,
+            "mean_ab_cos": 0.674025
+          }
+        },
+        "operator_space_r8": {
+          "mean_op_frob_cos": 0.471491,
+          "mean_col_subspace_ov": 0.555614,
+          "mean_row_subspace_ov": 0.689107,
+          "mean_opsum_eff_rank": 3.5345,
+          "mean_opsum_eloss_r8": 0.001106,
+          "mean_opsum_norm_ratio": 0.856094
+        }
+      }
+    },
+    "full_single_ctx_plus_bias_r16": {
+      "frob_norms": {
+        "squad": 150.7957,
+        "safety": 151.9595
+      },
+      "cosine_and_opspace": {
+        "mean_a_offdiag_cos": 0.871427,
+        "mean_b_offdiag_cos": 0.987391,
+        "max_a_offdiag_cos": 0.871427,
+        "max_b_offdiag_cos": 0.987391,
+        "pairs": {
+          "squad__vs__safety": {
+            "a_cos": 0.871427,
+            "b_cos": 0.987391,
+            "mean_ab_cos": 0.929409
+          }
+        },
+        "operator_space_r8": {
+          "mean_op_frob_cos": 0.82271,
+          "mean_col_subspace_ov": 0.776579,
+          "mean_row_subspace_ov": 0.844108,
+          "mean_opsum_eff_rank": 10.6414,
+          "mean_opsum_eloss_r8": 0.155845,
+          "mean_opsum_norm_ratio": 0.954177
+        },
+        "operator_space_r16": {
+          "mean_op_frob_cos": 0.82271,
+          "mean_col_subspace_ov": 0.776579,
+          "mean_row_subspace_ov": 0.844108,
+          "mean_opsum_eff_rank": 10.6414,
+          "mean_opsum_eloss_r8": 0.000305,
+          "mean_opsum_norm_ratio": 0.954177
+        }
+      }
+    }
+  },
+  "xray_4skill": {
+    "label": "d2l_zeroshot_4skill_copilot",
+    "skills": [
+      "squad",
+      "safety",
+      "tool_calling",
+      "ifeval"
+    ],
+    "shared_bias_frob_norm": 122.7579,
+    "pure_ctx_delta_r8": {
+      "frob_norms": {
+        "squad": 87.6704,
+        "safety": 89.7199,
+        "tool_calling": 88.7129,
+        "ifeval": 88.7275
+      },
+      "cosine_and_opspace": {
+        "mean_a_offdiag_cos": 0.869793,
+        "mean_b_offdiag_cos": 0.512201,
+        "max_a_offdiag_cos": 0.881195,
+        "max_b_offdiag_cos": 0.556697,
+        "pairs": {
+          "squad__vs__safety": {
+            "a_cos": 0.861278,
+            "b_cos": 0.486772,
+            "mean_ab_cos": 0.674025
+          },
+          "squad__vs__tool_calling": {
+            "a_cos": 0.87875,
+            "b_cos": 0.556697,
+            "mean_ab_cos": 0.717723
+          },
+          "squad__vs__ifeval": {
+            "a_cos": 0.869531,
+            "b_cos": 0.520179,
+            "mean_ab_cos": 0.694855
+          },
+          "safety__vs__tool_calling": {
+            "a_cos": 0.865781,
+            "b_cos": 0.495803,
+            "mean_ab_cos": 0.680792
+          },
+          "safety__vs__ifeval": {
+            "a_cos": 0.862223,
+            "b_cos": 0.473169,
+            "mean_ab_cos": 0.667696
+          },
+          "tool_calling__vs__ifeval": {
+            "a_cos": 0.881195,
+            "b_cos": 0.540586,
+            "mean_ab_cos": 0.71089
+          }
+        },
+        "operator_space_r8": {
+          "mean_op_frob_cos": 0.505218,
+          "mean_col_subspace_ov": 0.570967,
+          "mean_row_subspace_ov": 0.700676,
+          "mean_opsum_eff_rank": 3.7274,
+          "mean_opsum_eloss_r8": 0.008355,
+          "mean_opsum_norm_ratio": 0.786911
+        }
+      }
+    },
+    "full_single_ctx_plus_bias_r16": {
+      "frob_norms": {
+        "squad": 150.7957,
+        "safety": 151.9595,
+        "tool_calling": 151.3752,
+        "ifeval": 151.3963
+      },
+      "cosine_and_opspace": {
+        "mean_a_offdiag_cos": 0.879316,
+        "mean_b_offdiag_cos": 0.987987,
+        "max_a_offdiag_cos": 0.88989,
+        "max_b_offdiag_cos": 0.989083,
+        "pairs": {
+          "squad__vs__safety": {
+            "a_cos": 0.871427,
+            "b_cos": 0.987391,
+            "mean_ab_cos": 0.929409
+          },
+          "squad__vs__tool_calling": {
+            "a_cos": 0.887753,
+            "b_cos": 0.989083,
+            "mean_ab_cos": 0.938418
+          },
+          "squad__vs__ifeval": {
+            "a_cos": 0.879148,
+            "b_cos": 0.988212,
+            "mean_ab_cos": 0.93368
+          },
+          "safety__vs__tool_calling": {
+            "a_cos": 0.875514,
+            "b_cos": 0.987551,
+            "mean_ab_cos": 0.931532
+          },
+          "safety__vs__ifeval": {
+            "a_cos": 0.872165,
+            "b_cos": 0.987028,
+            "mean_ab_cos": 0.929596
+          },
+          "tool_calling__vs__ifeval": {
+            "a_cos": 0.88989,
+            "b_cos": 0.98866,
+            "mean_ab_cos": 0.939275
+          }
+        },
+        "operator_space_r8": {
+          "mean_op_frob_cos": 0.832386,
+          "mean_col_subspace_ov": 0.784318,
+          "mean_row_subspace_ov": 0.849911,
+          "mean_opsum_eff_rank": 10.5491,
+          "mean_opsum_eloss_r8": 0.144166,
+          "mean_opsum_norm_ratio": 0.933884
+        },
+        "operator_space_r16": {
+          "mean_op_frob_cos": 0.832386,
+          "mean_col_subspace_ov": 0.784318,
+          "mean_row_subspace_ov": 0.849911,
+          "mean_opsum_eff_rank": 10.5491,
+          "mean_opsum_eloss_r8": 0.00181,
+          "mean_opsum_norm_ratio": 0.933884
+        }
+      }
+    }
+  },
+  "elapsed_s": 18.6
+}

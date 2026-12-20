@@ -1,0 +1,606 @@
+﻿{
+    "updated_at":  "2026-12-12T16:22:51+08:00",
+    "protocol":  "Qwen3.5-9B | ALFWorld Full-274 | h=50, obs=0, 3072 + thinking_closure | Stage-2A (I - P P^T)",
+    "batches":  {
+                    "stage2a_ps_summary.json":  {
+                                                    "backbone":  "Qwen3.5-9B Stage-2A (ps_anchors)",
+                                                    "benchmark":  "ALFWorld full274 (274 episodes)",
+                                                    "protocol":  {
+                                                                     "template":  "ALFWORLD_TEMPLATE",
+                                                                     "history_length":  50,
+                                                                     "obs_max_chars":  0,
+                                                                     "max_steps":  50,
+                                                                     "max_new_tokens":  3072
+                                                                 },
+                                                    "updated_at":  "2026-12-12T16:09:51+08:00",
+                                                    "results":  {
+                                                                    "PS-R1 SkillVec (I-P_nothink) Mean a=0.8 (r=40)":  {
+                                                                                                                           "completed_episodes":  274,
+                                                                                                                           "overall_won":  226,
+                                                                                                                           "overall_rate":  82.48,
+                                                                                                                           "avg_steps":  21.71,
+                                                                                                                           "avg_nothing_happens":  0.48,
+                                                                                                                           "invalid_tag_rate":  0.08,
+                                                                                                                           "categories":  {
+                                                                                                                                              "Pick":  98.31,
+                                                                                                                                              "Look":  96.77,
+                                                                                                                                              "Clean":  75.86,
+                                                                                                                                              "Heat":  48.72,
+                                                                                                                                              "Cool":  76.09,
+                                                                                                                                              "Pick2":  97.56
+                                                                                                                                          },
+                                                                                                                           "category_counts":  {
+                                                                                                                                                   "pick_and_place":  {
+                                                                                                                                                                          "won":  58,
+                                                                                                                                                                          "total":  59
+                                                                                                                                                                      },
+                                                                                                                                                   "look_at_obj_in_light":  {
+                                                                                                                                                                                "won":  30,
+                                                                                                                                                                                "total":  31
+                                                                                                                                                                            },
+                                                                                                                                                   "clean":  {
+                                                                                                                                                                 "won":  44,
+                                                                                                                                                                 "total":  58
+                                                                                                                                                             },
+                                                                                                                                                   "heat":  {
+                                                                                                                                                                "won":  19,
+                                                                                                                                                                "total":  39
+                                                                                                                                                            },
+                                                                                                                                                   "cool":  {
+                                                                                                                                                                "won":  35,
+                                                                                                                                                                "total":  46
+                                                                                                                                                            },
+                                                                                                                                                   "pick_two_and_place":  {
+                                                                                                                                                                              "won":  40,
+                                                                                                                                                                              "total":  41
+                                                                                                                                                                          }
+                                                                                                                                               },
+                                                                                                                           "seen_rate":  78.57,
+                                                                                                                           "unseen_rate":  86.57
+                                                                                                                       },
+                                                                    "PS-R1 SkillVec (I-P_nothink) Plain Sum (r=40)":  {
+                                                                                                                          "completed_episodes":  274,
+                                                                                                                          "overall_won":  0,
+                                                                                                                          "overall_rate":  0.0,
+                                                                                                                          "avg_steps":  50.0,
+                                                                                                                          "avg_nothing_happens":  33.83,
+                                                                                                                          "invalid_tag_rate":  32.34,
+                                                                                                                          "categories":  {
+                                                                                                                                             "Pick":  0.0,
+                                                                                                                                             "Look":  0.0,
+                                                                                                                                             "Clean":  0.0,
+                                                                                                                                             "Heat":  0.0,
+                                                                                                                                             "Cool":  0.0,
+                                                                                                                                             "Pick2":  0.0
+                                                                                                                                         },
+                                                                                                                          "category_counts":  {
+                                                                                                                                                  "pick_and_place":  {
+                                                                                                                                                                         "won":  0,
+                                                                                                                                                                         "total":  59
+                                                                                                                                                                     },
+                                                                                                                                                  "look_at_obj_in_light":  {
+                                                                                                                                                                               "won":  0,
+                                                                                                                                                                               "total":  31
+                                                                                                                                                                           },
+                                                                                                                                                  "clean":  {
+                                                                                                                                                                "won":  0,
+                                                                                                                                                                "total":  58
+                                                                                                                                                            },
+                                                                                                                                                  "heat":  {
+                                                                                                                                                               "won":  0,
+                                                                                                                                                               "total":  39
+                                                                                                                                                           },
+                                                                                                                                                  "cool":  {
+                                                                                                                                                               "won":  0,
+                                                                                                                                                               "total":  46
+                                                                                                                                                           },
+                                                                                                                                                  "pick_two_and_place":  {
+                                                                                                                                                                             "won":  0,
+                                                                                                                                                                             "total":  41
+                                                                                                                                                                         }
+                                                                                                                                              },
+                                                                                                                          "seen_rate":  0.0,
+                                                                                                                          "unseen_rate":  0.0
+                                                                                                                      },
+                                                                    "PS-R1 SkillVec (I-P_think) Mean a=0.8 (r=40)":  {
+                                                                                                                         "completed_episodes":  274,
+                                                                                                                         "overall_won":  225,
+                                                                                                                         "overall_rate":  82.12,
+                                                                                                                         "avg_steps":  22.01,
+                                                                                                                         "avg_nothing_happens":  0.46,
+                                                                                                                         "invalid_tag_rate":  0.12,
+                                                                                                                         "categories":  {
+                                                                                                                                            "Pick":  96.61,
+                                                                                                                                            "Look":  93.55,
+                                                                                                                                            "Clean":  79.31,
+                                                                                                                                            "Heat":  41.03,
+                                                                                                                                            "Cool":  80.43,
+                                                                                                                                            "Pick2":  97.56
+                                                                                                                                        },
+                                                                                                                         "category_counts":  {
+                                                                                                                                                 "pick_and_place":  {
+                                                                                                                                                                        "won":  57,
+                                                                                                                                                                        "total":  59
+                                                                                                                                                                    },
+                                                                                                                                                 "look_at_obj_in_light":  {
+                                                                                                                                                                              "won":  29,
+                                                                                                                                                                              "total":  31
+                                                                                                                                                                          },
+                                                                                                                                                 "clean":  {
+                                                                                                                                                               "won":  46,
+                                                                                                                                                               "total":  58
+                                                                                                                                                           },
+                                                                                                                                                 "heat":  {
+                                                                                                                                                              "won":  16,
+                                                                                                                                                              "total":  39
+                                                                                                                                                          },
+                                                                                                                                                 "cool":  {
+                                                                                                                                                              "won":  37,
+                                                                                                                                                              "total":  46
+                                                                                                                                                          },
+                                                                                                                                                 "pick_two_and_place":  {
+                                                                                                                                                                            "won":  40,
+                                                                                                                                                                            "total":  41
+                                                                                                                                                                        }
+                                                                                                                                             },
+                                                                                                                         "seen_rate":  79.29,
+                                                                                                                         "unseen_rate":  85.07
+                                                                                                                     },
+                                                                    "PS-R1 SkillVec (I-P_think) Plain Sum (r=40)":  {
+                                                                                                                        "completed_episodes":  274,
+                                                                                                                        "overall_won":  0,
+                                                                                                                        "overall_rate":  0.0,
+                                                                                                                        "avg_steps":  50.0,
+                                                                                                                        "avg_nothing_happens":  49.95,
+                                                                                                                        "invalid_tag_rate":  0.11,
+                                                                                                                        "categories":  {
+                                                                                                                                           "Pick":  0.0,
+                                                                                                                                           "Look":  0.0,
+                                                                                                                                           "Clean":  0.0,
+                                                                                                                                           "Heat":  0.0,
+                                                                                                                                           "Cool":  0.0,
+                                                                                                                                           "Pick2":  0.0
+                                                                                                                                       },
+                                                                                                                        "category_counts":  {
+                                                                                                                                                "pick_and_place":  {
+                                                                                                                                                                       "won":  0,
+                                                                                                                                                                       "total":  59
+                                                                                                                                                                   },
+                                                                                                                                                "look_at_obj_in_light":  {
+                                                                                                                                                                             "won":  0,
+                                                                                                                                                                             "total":  31
+                                                                                                                                                                         },
+                                                                                                                                                "clean":  {
+                                                                                                                                                              "won":  0,
+                                                                                                                                                              "total":  58
+                                                                                                                                                          },
+                                                                                                                                                "heat":  {
+                                                                                                                                                             "won":  0,
+                                                                                                                                                             "total":  39
+                                                                                                                                                         },
+                                                                                                                                                "cool":  {
+                                                                                                                                                             "won":  0,
+                                                                                                                                                             "total":  46
+                                                                                                                                                         },
+                                                                                                                                                "pick_two_and_place":  {
+                                                                                                                                                                           "won":  0,
+                                                                                                                                                                           "total":  41
+                                                                                                                                                                       }
+                                                                                                                                            },
+                                                                                                                        "seen_rate":  0.0,
+                                                                                                                        "unseen_rate":  0.0
+                                                                                                                    },
+                                                                    "PS-R2A SkillVec (I-P_nothink) Mean a=0.8 (r=40)":  {
+                                                                                                                            "completed_episodes":  274,
+                                                                                                                            "overall_won":  237,
+                                                                                                                            "overall_rate":  86.5,
+                                                                                                                            "avg_steps":  20.56,
+                                                                                                                            "avg_nothing_happens":  0.47,
+                                                                                                                            "invalid_tag_rate":  0.11,
+                                                                                                                            "categories":  {
+                                                                                                                                               "Pick":  100.0,
+                                                                                                                                               "Look":  96.77,
+                                                                                                                                               "Clean":  81.03,
+                                                                                                                                               "Heat":  56.41,
+                                                                                                                                               "Cool":  84.78,
+                                                                                                                                               "Pick2":  97.56
+                                                                                                                                           },
+                                                                                                                            "category_counts":  {
+                                                                                                                                                    "pick_and_place":  {
+                                                                                                                                                                           "won":  59,
+                                                                                                                                                                           "total":  59
+                                                                                                                                                                       },
+                                                                                                                                                    "look_at_obj_in_light":  {
+                                                                                                                                                                                 "won":  30,
+                                                                                                                                                                                 "total":  31
+                                                                                                                                                                             },
+                                                                                                                                                    "clean":  {
+                                                                                                                                                                  "won":  47,
+                                                                                                                                                                  "total":  58
+                                                                                                                                                              },
+                                                                                                                                                    "heat":  {
+                                                                                                                                                                 "won":  22,
+                                                                                                                                                                 "total":  39
+                                                                                                                                                             },
+                                                                                                                                                    "cool":  {
+                                                                                                                                                                 "won":  39,
+                                                                                                                                                                 "total":  46
+                                                                                                                                                             },
+                                                                                                                                                    "pick_two_and_place":  {
+                                                                                                                                                                               "won":  40,
+                                                                                                                                                                               "total":  41
+                                                                                                                                                                           }
+                                                                                                                                                },
+                                                                                                                            "seen_rate":  83.57,
+                                                                                                                            "unseen_rate":  89.55
+                                                                                                                        },
+                                                                    "PS-R2A SkillVec (I-P_nothink) Plain Sum (r=40)":  {
+                                                                                                                           "completed_episodes":  274,
+                                                                                                                           "overall_won":  0,
+                                                                                                                           "overall_rate":  0.0,
+                                                                                                                           "avg_steps":  50.0,
+                                                                                                                           "avg_nothing_happens":  0.0,
+                                                                                                                           "invalid_tag_rate":  100.0,
+                                                                                                                           "categories":  {
+                                                                                                                                              "Pick":  0.0,
+                                                                                                                                              "Look":  0.0,
+                                                                                                                                              "Clean":  0.0,
+                                                                                                                                              "Heat":  0.0,
+                                                                                                                                              "Cool":  0.0,
+                                                                                                                                              "Pick2":  0.0
+                                                                                                                                          },
+                                                                                                                           "category_counts":  {
+                                                                                                                                                   "pick_and_place":  {
+                                                                                                                                                                          "won":  0,
+                                                                                                                                                                          "total":  59
+                                                                                                                                                                      },
+                                                                                                                                                   "look_at_obj_in_light":  {
+                                                                                                                                                                                "won":  0,
+                                                                                                                                                                                "total":  31
+                                                                                                                                                                            },
+                                                                                                                                                   "clean":  {
+                                                                                                                                                                 "won":  0,
+                                                                                                                                                                 "total":  58
+                                                                                                                                                             },
+                                                                                                                                                   "heat":  {
+                                                                                                                                                                "won":  0,
+                                                                                                                                                                "total":  39
+                                                                                                                                                            },
+                                                                                                                                                   "cool":  {
+                                                                                                                                                                "won":  0,
+                                                                                                                                                                "total":  46
+                                                                                                                                                            },
+                                                                                                                                                   "pick_two_and_place":  {
+                                                                                                                                                                              "won":  0,
+                                                                                                                                                                              "total":  41
+                                                                                                                                                                          }
+                                                                                                                                               },
+                                                                                                                           "seen_rate":  0.0,
+                                                                                                                           "unseen_rate":  0.0
+                                                                                                                       },
+                                                                    "PS-R2A SkillVec (I-P_think) Plain Sum (r=40)":  {
+                                                                                                                         "completed_episodes":  274,
+                                                                                                                         "overall_won":  0,
+                                                                                                                         "overall_rate":  0.0,
+                                                                                                                         "avg_steps":  50.0,
+                                                                                                                         "avg_nothing_happens":  0.0,
+                                                                                                                         "invalid_tag_rate":  100.0,
+                                                                                                                         "categories":  {
+                                                                                                                                            "Pick":  0.0,
+                                                                                                                                            "Look":  0.0,
+                                                                                                                                            "Clean":  0.0,
+                                                                                                                                            "Heat":  0.0,
+                                                                                                                                            "Cool":  0.0,
+                                                                                                                                            "Pick2":  0.0
+                                                                                                                                        },
+                                                                                                                         "category_counts":  {
+                                                                                                                                                 "pick_and_place":  {
+                                                                                                                                                                        "won":  0,
+                                                                                                                                                                        "total":  59
+                                                                                                                                                                    },
+                                                                                                                                                 "look_at_obj_in_light":  {
+                                                                                                                                                                              "won":  0,
+                                                                                                                                                                              "total":  31
+                                                                                                                                                                          },
+                                                                                                                                                 "clean":  {
+                                                                                                                                                               "won":  0,
+                                                                                                                                                               "total":  58
+                                                                                                                                                           },
+                                                                                                                                                 "heat":  {
+                                                                                                                                                              "won":  0,
+                                                                                                                                                              "total":  39
+                                                                                                                                                          },
+                                                                                                                                                 "cool":  {
+                                                                                                                                                              "won":  0,
+                                                                                                                                                              "total":  46
+                                                                                                                                                          },
+                                                                                                                                                 "pick_two_and_place":  {
+                                                                                                                                                                            "won":  0,
+                                                                                                                                                                            "total":  41
+                                                                                                                                                                        }
+                                                                                                                                             },
+                                                                                                                         "seen_rate":  0.0,
+                                                                                                                         "unseen_rate":  0.0
+                                                                                                                     }
+                                                                }
+                                                },
+                    "stage2a_ls_summary.json":  {
+                                                    "backbone":  "Qwen3.5-9B Stage-2A (ls_anchors)",
+                                                    "benchmark":  "ALFWorld full274 (274 episodes)",
+                                                    "protocol":  {
+                                                                     "template":  "ALFWORLD_TEMPLATE",
+                                                                     "history_length":  50,
+                                                                     "obs_max_chars":  0,
+                                                                     "max_steps":  50,
+                                                                     "max_new_tokens":  3072
+                                                                 },
+                                                    "updated_at":  "2026-12-12T16:22:48+08:00",
+                                                    "results":  {
+                                                                    "LS-R1 SkillVec (I-P_nothink) Mean a=0.8 (r=40)":  {
+                                                                                                                           "completed_episodes":  274,
+                                                                                                                           "overall_won":  212,
+                                                                                                                           "overall_rate":  77.37,
+                                                                                                                           "avg_steps":  23.86,
+                                                                                                                           "avg_nothing_happens":  0.62,
+                                                                                                                           "invalid_tag_rate":  0.23,
+                                                                                                                           "categories":  {
+                                                                                                                                              "Pick":  96.61,
+                                                                                                                                              "Look":  93.55,
+                                                                                                                                              "Clean":  81.03,
+                                                                                                                                              "Heat":  25.64,
+                                                                                                                                              "Cool":  60.87,
+                                                                                                                                              "Pick2":  100.0
+                                                                                                                                          },
+                                                                                                                           "category_counts":  {
+                                                                                                                                                   "pick_and_place":  {
+                                                                                                                                                                          "won":  57,
+                                                                                                                                                                          "total":  59
+                                                                                                                                                                      },
+                                                                                                                                                   "look_at_obj_in_light":  {
+                                                                                                                                                                                "won":  29,
+                                                                                                                                                                                "total":  31
+                                                                                                                                                                            },
+                                                                                                                                                   "clean":  {
+                                                                                                                                                                 "won":  47,
+                                                                                                                                                                 "total":  58
+                                                                                                                                                             },
+                                                                                                                                                   "heat":  {
+                                                                                                                                                                "won":  10,
+                                                                                                                                                                "total":  39
+                                                                                                                                                            },
+                                                                                                                                                   "cool":  {
+                                                                                                                                                                "won":  28,
+                                                                                                                                                                "total":  46
+                                                                                                                                                            },
+                                                                                                                                                   "pick_two_and_place":  {
+                                                                                                                                                                              "won":  41,
+                                                                                                                                                                              "total":  41
+                                                                                                                                                                          }
+                                                                                                                                               },
+                                                                                                                           "seen_rate":  74.29,
+                                                                                                                           "unseen_rate":  80.6
+                                                                                                                       },
+                                                                    "LS-R1 SkillVec (I-P_nothink) Plain Sum (r=40)":  {
+                                                                                                                          "completed_episodes":  274,
+                                                                                                                          "overall_won":  0,
+                                                                                                                          "overall_rate":  0.0,
+                                                                                                                          "avg_steps":  50.0,
+                                                                                                                          "avg_nothing_happens":  37.58,
+                                                                                                                          "invalid_tag_rate":  24.85,
+                                                                                                                          "categories":  {
+                                                                                                                                             "Pick":  0.0,
+                                                                                                                                             "Look":  0.0,
+                                                                                                                                             "Clean":  0.0,
+                                                                                                                                             "Heat":  0.0,
+                                                                                                                                             "Cool":  0.0,
+                                                                                                                                             "Pick2":  0.0
+                                                                                                                                         },
+                                                                                                                          "category_counts":  {
+                                                                                                                                                  "pick_and_place":  {
+                                                                                                                                                                         "won":  0,
+                                                                                                                                                                         "total":  59
+                                                                                                                                                                     },
+                                                                                                                                                  "look_at_obj_in_light":  {
+                                                                                                                                                                               "won":  0,
+                                                                                                                                                                               "total":  31
+                                                                                                                                                                           },
+                                                                                                                                                  "clean":  {
+                                                                                                                                                                "won":  0,
+                                                                                                                                                                "total":  58
+                                                                                                                                                            },
+                                                                                                                                                  "heat":  {
+                                                                                                                                                               "won":  0,
+                                                                                                                                                               "total":  39
+                                                                                                                                                           },
+                                                                                                                                                  "cool":  {
+                                                                                                                                                               "won":  0,
+                                                                                                                                                               "total":  46
+                                                                                                                                                           },
+                                                                                                                                                  "pick_two_and_place":  {
+                                                                                                                                                                             "won":  0,
+                                                                                                                                                                             "total":  41
+                                                                                                                                                                         }
+                                                                                                                                              },
+                                                                                                                          "seen_rate":  0.0,
+                                                                                                                          "unseen_rate":  0.0
+                                                                                                                      },
+                                                                    "LS-R1 SkillVec (I-P_think) Mean a=0.8 (r=40)":  {
+                                                                                                                         "completed_episodes":  274,
+                                                                                                                         "overall_won":  222,
+                                                                                                                         "overall_rate":  81.02,
+                                                                                                                         "avg_steps":  23.51,
+                                                                                                                         "avg_nothing_happens":  0.5,
+                                                                                                                         "invalid_tag_rate":  0.17,
+                                                                                                                         "categories":  {
+                                                                                                                                            "Pick":  100.0,
+                                                                                                                                            "Look":  96.77,
+                                                                                                                                            "Clean":  79.31,
+                                                                                                                                            "Heat":  35.9,
+                                                                                                                                            "Cool":  69.57,
+                                                                                                                                            "Pick2":  100.0
+                                                                                                                                        },
+                                                                                                                         "category_counts":  {
+                                                                                                                                                 "pick_and_place":  {
+                                                                                                                                                                        "won":  59,
+                                                                                                                                                                        "total":  59
+                                                                                                                                                                    },
+                                                                                                                                                 "look_at_obj_in_light":  {
+                                                                                                                                                                              "won":  30,
+                                                                                                                                                                              "total":  31
+                                                                                                                                                                          },
+                                                                                                                                                 "clean":  {
+                                                                                                                                                               "won":  46,
+                                                                                                                                                               "total":  58
+                                                                                                                                                           },
+                                                                                                                                                 "heat":  {
+                                                                                                                                                              "won":  14,
+                                                                                                                                                              "total":  39
+                                                                                                                                                          },
+                                                                                                                                                 "cool":  {
+                                                                                                                                                              "won":  32,
+                                                                                                                                                              "total":  46
+                                                                                                                                                          },
+                                                                                                                                                 "pick_two_and_place":  {
+                                                                                                                                                                            "won":  41,
+                                                                                                                                                                            "total":  41
+                                                                                                                                                                        }
+                                                                                                                                             },
+                                                                                                                         "seen_rate":  80.0,
+                                                                                                                         "unseen_rate":  82.09
+                                                                                                                     },
+                                                                    "LS-R1 SkillVec (I-P_think) Plain Sum (r=40)":  {
+                                                                                                                        "completed_episodes":  274,
+                                                                                                                        "overall_won":  0,
+                                                                                                                        "overall_rate":  0.0,
+                                                                                                                        "avg_steps":  50.0,
+                                                                                                                        "avg_nothing_happens":  49.99,
+                                                                                                                        "invalid_tag_rate":  0.03,
+                                                                                                                        "categories":  {
+                                                                                                                                           "Pick":  0.0,
+                                                                                                                                           "Look":  0.0,
+                                                                                                                                           "Clean":  0.0,
+                                                                                                                                           "Heat":  0.0,
+                                                                                                                                           "Cool":  0.0,
+                                                                                                                                           "Pick2":  0.0
+                                                                                                                                       },
+                                                                                                                        "category_counts":  {
+                                                                                                                                                "pick_and_place":  {
+                                                                                                                                                                       "won":  0,
+                                                                                                                                                                       "total":  59
+                                                                                                                                                                   },
+                                                                                                                                                "look_at_obj_in_light":  {
+                                                                                                                                                                             "won":  0,
+                                                                                                                                                                             "total":  31
+                                                                                                                                                                         },
+                                                                                                                                                "clean":  {
+                                                                                                                                                              "won":  0,
+                                                                                                                                                              "total":  58
+                                                                                                                                                          },
+                                                                                                                                                "heat":  {
+                                                                                                                                                             "won":  0,
+                                                                                                                                                             "total":  39
+                                                                                                                                                         },
+                                                                                                                                                "cool":  {
+                                                                                                                                                             "won":  0,
+                                                                                                                                                             "total":  46
+                                                                                                                                                         },
+                                                                                                                                                "pick_two_and_place":  {
+                                                                                                                                                                           "won":  0,
+                                                                                                                                                                           "total":  41
+                                                                                                                                                                       }
+                                                                                                                                            },
+                                                                                                                        "seen_rate":  0.0,
+                                                                                                                        "unseen_rate":  0.0
+                                                                                                                    },
+                                                                    "LS-R2A SkillVec (I-P_nothink) Plain Sum (r=40)":  {
+                                                                                                                           "completed_episodes":  274,
+                                                                                                                           "overall_won":  0,
+                                                                                                                           "overall_rate":  0.0,
+                                                                                                                           "avg_steps":  50.0,
+                                                                                                                           "avg_nothing_happens":  0.0,
+                                                                                                                           "invalid_tag_rate":  100.0,
+                                                                                                                           "categories":  {
+                                                                                                                                              "Pick":  0.0,
+                                                                                                                                              "Look":  0.0,
+                                                                                                                                              "Clean":  0.0,
+                                                                                                                                              "Heat":  0.0,
+                                                                                                                                              "Cool":  0.0,
+                                                                                                                                              "Pick2":  0.0
+                                                                                                                                          },
+                                                                                                                           "category_counts":  {
+                                                                                                                                                   "pick_and_place":  {
+                                                                                                                                                                          "won":  0,
+                                                                                                                                                                          "total":  59
+                                                                                                                                                                      },
+                                                                                                                                                   "look_at_obj_in_light":  {
+                                                                                                                                                                                "won":  0,
+                                                                                                                                                                                "total":  31
+                                                                                                                                                                            },
+                                                                                                                                                   "clean":  {
+                                                                                                                                                                 "won":  0,
+                                                                                                                                                                 "total":  58
+                                                                                                                                                             },
+                                                                                                                                                   "heat":  {
+                                                                                                                                                                "won":  0,
+                                                                                                                                                                "total":  39
+                                                                                                                                                            },
+                                                                                                                                                   "cool":  {
+                                                                                                                                                                "won":  0,
+                                                                                                                                                                "total":  46
+                                                                                                                                                            },
+                                                                                                                                                   "pick_two_and_place":  {
+                                                                                                                                                                              "won":  0,
+                                                                                                                                                                              "total":  41
+                                                                                                                                                                          }
+                                                                                                                                               },
+                                                                                                                           "seen_rate":  0.0,
+                                                                                                                           "unseen_rate":  0.0
+                                                                                                                       },
+                                                                    "LS-R2A SkillVec (I-P_think) Plain Sum (r=40)":  {
+                                                                                                                         "completed_episodes":  274,
+                                                                                                                         "overall_won":  0,
+                                                                                                                         "overall_rate":  0.0,
+                                                                                                                         "avg_steps":  50.0,
+                                                                                                                         "avg_nothing_happens":  0.0,
+                                                                                                                         "invalid_tag_rate":  100.0,
+                                                                                                                         "categories":  {
+                                                                                                                                            "Pick":  0.0,
+                                                                                                                                            "Look":  0.0,
+                                                                                                                                            "Clean":  0.0,
+                                                                                                                                            "Heat":  0.0,
+                                                                                                                                            "Cool":  0.0,
+                                                                                                                                            "Pick2":  0.0
+                                                                                                                                        },
+                                                                                                                         "category_counts":  {
+                                                                                                                                                 "pick_and_place":  {
+                                                                                                                                                                        "won":  0,
+                                                                                                                                                                        "total":  59
+                                                                                                                                                                    },
+                                                                                                                                                 "look_at_obj_in_light":  {
+                                                                                                                                                                              "won":  0,
+                                                                                                                                                                              "total":  31
+                                                                                                                                                                          },
+                                                                                                                                                 "clean":  {
+                                                                                                                                                               "won":  0,
+                                                                                                                                                               "total":  58
+                                                                                                                                                           },
+                                                                                                                                                 "heat":  {
+                                                                                                                                                              "won":  0,
+                                                                                                                                                              "total":  39
+                                                                                                                                                          },
+                                                                                                                                                 "cool":  {
+                                                                                                                                                              "won":  0,
+                                                                                                                                                              "total":  46
+                                                                                                                                                          },
+                                                                                                                                                 "pick_two_and_place":  {
+                                                                                                                                                                            "won":  0,
+                                                                                                                                                                            "total":  41
+                                                                                                                                                                        }
+                                                                                                                                             },
+                                                                                                                         "seen_rate":  0.0,
+                                                                                                                         "unseen_rate":  0.0
+                                                                                                                     }
+                                                                }
+                                                }
+                }
+}

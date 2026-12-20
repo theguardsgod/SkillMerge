@@ -1,0 +1,122 @@
+﻿{
+    "ps_r1":  {
+                  "pthink_mean_a08":  {
+                                          "modules":  248,
+                                          "scale_per_skill":  0.16,
+                                          "pad_rank":  64,
+                                          "energy_removed_frac":  0.013574,
+                                          "max_p_leak":  2.9270732801225535E-09
+                                      },
+                  "pthink_sum":  {
+                                     "modules":  248,
+                                     "scale_per_skill":  1.0,
+                                     "pad_rank":  64,
+                                     "energy_removed_frac":  0.013574,
+                                     "max_p_leak":  2.9270732801225535E-09
+                                 },
+                  "pnothink_mean_a08":  {
+                                            "modules":  248,
+                                            "scale_per_skill":  0.16,
+                                            "pad_rank":  64,
+                                            "energy_removed_frac":  0.013088,
+                                            "max_p_leak":  2.8624484646466527E-09
+                                        },
+                  "pnothink_sum":  {
+                                       "modules":  248,
+                                       "scale_per_skill":  1.0,
+                                       "pad_rank":  64,
+                                       "energy_removed_frac":  0.013088,
+                                       "max_p_leak":  2.8624484646466527E-09
+                                   }
+              },
+    "ps_r2a":  {
+                   "pthink_mean_a08":  {
+                                           "modules":  248,
+                                           "scale_per_skill":  0.16,
+                                           "pad_rank":  64,
+                                           "energy_removed_frac":  0.011924,
+                                           "max_p_leak":  4.1360403488891711E-09
+                                       },
+                   "pthink_sum":  {
+                                      "modules":  248,
+                                      "scale_per_skill":  1.0,
+                                      "pad_rank":  64,
+                                      "energy_removed_frac":  0.011924,
+                                      "max_p_leak":  4.1360403488891711E-09
+                                  },
+                   "pnothink_mean_a08":  {
+                                             "modules":  248,
+                                             "scale_per_skill":  0.16,
+                                             "pad_rank":  64,
+                                             "energy_removed_frac":  0.011328,
+                                             "max_p_leak":  3.1138778862240354E-09
+                                         },
+                   "pnothink_sum":  {
+                                        "modules":  248,
+                                        "scale_per_skill":  1.0,
+                                        "pad_rank":  64,
+                                        "energy_removed_frac":  0.011328,
+                                        "max_p_leak":  3.1138778862240354E-09
+                                    }
+               },
+    "ls_r1":  {
+                  "pthink_mean_a08":  {
+                                          "modules":  248,
+                                          "scale_per_skill":  0.16,
+                                          "pad_rank":  64,
+                                          "energy_removed_frac":  0.013718,
+                                          "max_p_leak":  3.1967231231215231E-09
+                                      },
+                  "pthink_sum":  {
+                                     "modules":  248,
+                                     "scale_per_skill":  1.0,
+                                     "pad_rank":  64,
+                                     "energy_removed_frac":  0.013718,
+                                     "max_p_leak":  3.1967231231215231E-09
+                                 },
+                  "pnothink_mean_a08":  {
+                                            "modules":  248,
+                                            "scale_per_skill":  0.16,
+                                            "pad_rank":  64,
+                                            "energy_removed_frac":  0.013103,
+                                            "max_p_leak":  2.8942815844390197E-09
+                                        },
+                  "pnothink_sum":  {
+                                       "modules":  248,
+                                       "scale_per_skill":  1.0,
+                                       "pad_rank":  64,
+                                       "energy_removed_frac":  0.013103,
+                                       "max_p_leak":  2.8942815844390197E-09
+                                   }
+              },
+    "ls_r2a":  {
+                   "pthink_mean_a08":  {
+                                           "modules":  248,
+                                           "scale_per_skill":  0.16,
+                                           "pad_rank":  64,
+                                           "energy_removed_frac":  0.012199,
+                                           "max_p_leak":  3.2045278033589187E-09
+                                       },
+                   "pthink_sum":  {
+                                      "modules":  248,
+                                      "scale_per_skill":  1.0,
+                                      "pad_rank":  64,
+                                      "energy_removed_frac":  0.012199,
+                                      "max_p_leak":  3.2045278033589187E-09
+                                  },
+                   "pnothink_mean_a08":  {
+                                             "modules":  248,
+                                             "scale_per_skill":  0.16,
+                                             "pad_rank":  64,
+                                             "energy_removed_frac":  0.011768,
+                                             "max_p_leak":  3.098320172418094E-09
+                                         },
+                   "pnothink_sum":  {
+                                        "modules":  248,
+                                        "scale_per_skill":  1.0,
+                                        "pad_rank":  64,
+                                        "energy_removed_frac":  0.011768,
+                                        "max_p_leak":  3.098320172418094E-09
+                                    }
+               }
+}

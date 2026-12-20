@@ -1,0 +1,73 @@
+{
+  "arm_tag": "d2l_ce_only",
+  "best_val_selected_loss": 0.97954,
+  "cosine_and_opspace_after": {
+    "full_single_r16": {
+      "max_a_offdiag_cos": 0.96334,
+      "max_b_offdiag_cos": 0.999108,
+      "mean_a_offdiag_cos": 0.96334,
+      "mean_b_offdiag_cos": 0.999108,
+      "operator_space_r8": {
+        "mean_col_subspace_ov": 0.951962,
+        "mean_op_frob_cos": 0.981031,
+        "mean_opsum_eff_rank": 9.8875,
+        "mean_opsum_eloss_r8": 0.118711,
+        "mean_opsum_norm_ratio": 0.995241,
+        "mean_row_subspace_ov": 0.958903
+      },
+      "pairs": {
+        "squad__vs__safety": {
+          "a_cos": 0.96334,
+          "b_cos": 0.999108,
+          "mean_ab_cos": 0.981224
+        }
+      }
+    },
+    "pure_ctx_delta_r8": {
+      "max_a_offdiag_cos": 0.958483,
+      "max_b_offdiag_cos": 0.952139,
+      "mean_a_offdiag_cos": 0.958483,
+      "mean_b_offdiag_cos": 0.952139,
+      "operator_space_r8": {
+        "mean_col_subspace_ov": 0.904334,
+        "mean_op_frob_cos": 0.910316,
+        "mean_opsum_eff_rank": 2.686,
+        "mean_opsum_eloss_r8": 0.000103,
+        "mean_opsum_norm_ratio": 0.977291,
+        "mean_row_subspace_ov": 0.917985
+      },
+      "pairs": {
+        "squad__vs__safety": {
+          "a_cos": 0.958483,
+          "b_cos": 0.952139,
+          "mean_ab_cos": 0.955311
+        }
+      }
+    }
+  },
+  "decor_mode": "none",
+  "decor_weight": 0.0,
+  "epochs": 2,
+  "lr": 5e-05,
+  "merge_aware_weight": 0.0,
+  "merge_rank": 8,
+  "opt_steps": 936,
+  "val0_merge2_r8": {
+    "loss": 1.58106,
+    "tok_acc": 0.61495
+  },
+  "val0_native_r24": {
+    "loss": 1.50277,
+    "tok_acc": 0.61259
+  },
+  "val0_single": {
+    "loss": 1.5534,
+    "tok_acc": 0.61249
+  },
+  "val_base": {
+    "loss": 2.00016,
+    "tok_acc": 0.59469
+  },
+  "val_select_key": "single",
+  "wall_s": 4899.2
+}

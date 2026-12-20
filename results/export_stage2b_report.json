@@ -1,0 +1,28 @@
+﻿{
+    "elapsed_s":  1094.4,
+    "diag_energy_removed_frac":  {
+                                     "native_sft_s0_pthink":  0.019643,
+                                     "native_sft_s0_pnothink":  0.018708,
+                                     "native_sft_core_r16_pthink":  0.030391
+                                 },
+    "s0_baselines":  {
+                         "sum":  "ok",
+                         "avg":  "ok",
+                         "opcm":  {
+                                      "last_lambda":  2.103223992166006
+                                  },
+                         "isoc":  "ok",
+                         "mc_knots_035":  "ok (a10, a08)",
+                         "dense_recipes":  "ok (ties, magmax)"
+                     },
+    "3s_baselines":  {
+                         "sum":  "ok",
+                         "avg":  "ok",
+                         "opcm":  {
+                                      "last_lambda":  2.093265873110856
+                                  },
+                         "isoc":  "ok",
+                         "mc_knots_035":  "ok (a10, a08)",
+                         "dense_recipes":  "ok (ties, magmax)"
+                     }
+}

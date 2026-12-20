@@ -1,0 +1,43 @@
+{
+    "arm_tag":  "r2a_opfrob_ma",
+    "best_val_merge2_r8_loss":  0.93743,
+    "cosine_and_opspace_after":  {
+                                     "max_a_offdiag_cos":  0.959187,
+                                     "max_b_offdiag_cos":  0.933649,
+                                     "mean_a_offdiag_cos":  0.959187,
+                                     "mean_b_offdiag_cos":  0.933649,
+                                     "operator_space":  {
+                                                            "mean_col_subspace_ov":  0.58834,
+                                                            "mean_op_frob_cos":  -0.030668,
+                                                            "mean_opsum_eff_rank":  3.9485,
+                                                            "mean_opsum_eloss_r8":  0.006436,
+                                                            "mean_opsum_norm_ratio":  0.702765,
+                                                            "mean_row_subspace_ov":  0.660222
+                                                        },
+                                     "pairs":  {
+                                                   "squad__vs__safety":  {
+                                                                             "a_cos":  0.959187,
+                                                                             "b_cos":  0.933649,
+                                                                             "mean_ab_cos":  0.946418
+                                                                         }
+                                               }
+                                 },
+    "decor_mode":  "op_frob",
+    "decor_weight":  1.5,
+    "epochs":  2,
+    "merge_aware_weight":  0.5,
+    "opt_steps":  936,
+    "val0_merge2_r8":  {
+                           "loss":  1.22772,
+                           "tok_acc":  0.6583
+                       },
+    "val0_single":  {
+                        "loss":  1.23441,
+                        "tok_acc":  0.65657
+                    },
+    "val_base":  {
+                     "loss":  1.20229,
+                     "tok_acc":  0.6707
+                 },
+    "wall_s":  12419.4
+}

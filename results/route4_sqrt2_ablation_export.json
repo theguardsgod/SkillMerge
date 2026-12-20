@@ -1,0 +1,239 @@
+{
+  "arms": {
+    "d2l_r1_flat_ma": {
+      "ckpt_match_saved_opsum_r16": {
+        "max_abs_diff": 0.678498,
+        "mean_tensor_cos": 0.98947
+      },
+      "component_norms": {
+        "bias_shared": 20.4993,
+        "ctx_safety": 10.4173,
+        "ctx_squad": 12.3141,
+        "full_safety": 23.1587,
+        "full_squad": 24.1775,
+        "pure_ctx_norm_ratio_scale050": 0.92202,
+        "pure_ctx_norm_ratio_scale0707": 1.30393,
+        "pure_ctx_norm_ratio_scale100": 1.84404
+      },
+      "variants": {
+        "d2l_r1_flat_ma_ctx_sqrt2_r16": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r1_flat_ma_ctx_sqrt2_r16",
+          "exported": true,
+          "full_norm": 25.5807,
+          "full_norm_ratio": 1.08081,
+          "rank": 16,
+          "svd_eloss": 7.4e-05,
+          "val": {
+            "loss": 1.00109,
+            "tok_acc": 0.70302
+          }
+        },
+        "d2l_r1_flat_ma_ctx_sqrt2_r8": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r1_flat_ma_ctx_sqrt2_r8",
+          "exported": true,
+          "full_norm": 24.2647,
+          "full_norm_ratio": 1.02521,
+          "rank": 8,
+          "svd_eloss": 0.094236,
+          "val": {
+            "loss": 0.99828,
+            "tok_acc": 0.70384
+          }
+        },
+        "ref_native_concat_r24": {
+          "exported": false,
+          "full_norm": 29.6924,
+          "full_norm_ratio": 1.25453,
+          "rank": 24,
+          "svd_eloss": 0.0,
+          "val": {
+            "loss": 1.04862,
+            "tok_acc": 0.69257
+          }
+        },
+        "ref_opmean_r24": {
+          "exported": false,
+          "full_norm": 23.2171,
+          "full_norm_ratio": 0.98094,
+          "rank": 24,
+          "svd_eloss": 0.0,
+          "val": {
+            "loss": 0.98297,
+            "tok_acc": 0.70719
+          }
+        },
+        "ref_opsum_r16": {
+          "exported": false,
+          "full_norm": 23.216,
+          "full_norm_ratio": 0.9809,
+          "rank": 16,
+          "svd_eloss": 4.5e-05,
+          "val": {
+            "loss": 0.98278,
+            "tok_acc": 0.70671
+          }
+        },
+        "ref_opsum_r8": {
+          "exported": false,
+          "full_norm": 22.1043,
+          "full_norm_ratio": 0.93393,
+          "rank": 8,
+          "svd_eloss": 0.088805,
+          "val": {
+            "loss": 0.98309,
+            "tok_acc": 0.70713
+          }
+        }
+      }
+    },
+    "d2l_r2a_opfrob_ma": {
+      "ckpt_match_saved_opsum_r16": {
+        "max_abs_diff": 0.749601,
+        "mean_tensor_cos": 0.96379
+      },
+      "component_norms": {
+        "bias_shared": 20.5125,
+        "ctx_safety": 10.6255,
+        "ctx_squad": 12.5588,
+        "full_safety": 23.2762,
+        "full_squad": 24.3401,
+        "pure_ctx_norm_ratio_scale050": 0.72868,
+        "pure_ctx_norm_ratio_scale0707": 1.03051,
+        "pure_ctx_norm_ratio_scale100": 1.45736
+      },
+      "variants": {
+        "d2l_r2a_opfrob_ma_ctx_sqrt2_r16": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_ctx_sqrt2_r16",
+          "exported": true,
+          "full_norm": 23.9433,
+          "full_norm_ratio": 1.00568,
+          "rank": 16,
+          "svd_eloss": 0.000141,
+          "val": {
+            "loss": 0.99479,
+            "tok_acc": 0.70581
+          }
+        },
+        "d2l_r2a_opfrob_ma_ctx_sqrt2_r24": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_ctx_sqrt2_r24",
+          "exported": true,
+          "full_norm": 23.946,
+          "full_norm_ratio": 1.00579,
+          "rank": 24,
+          "svd_eloss": 0.0,
+          "val": {
+            "loss": 0.99497,
+            "tok_acc": 0.70569
+          }
+        },
+        "d2l_r2a_opfrob_ma_ctx_sqrt2_r8": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_ctx_sqrt2_r8",
+          "exported": true,
+          "full_norm": 22.2617,
+          "full_norm_ratio": 0.93505,
+          "rank": 8,
+          "svd_eloss": 0.130262,
+          "val": {
+            "loss": 0.99222,
+            "tok_acc": 0.70669
+          }
+        },
+        "d2l_r2a_opfrob_ma_ctx_sum_r16": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_ctx_sum_r16",
+          "exported": true,
+          "full_norm": 26.8649,
+          "full_norm_ratio": 1.12839,
+          "rank": 16,
+          "svd_eloss": 0.000218,
+          "val": {
+            "loss": 1.03212,
+            "tok_acc": 0.69728
+          }
+        },
+        "d2l_r2a_opfrob_ma_ctx_sum_r8": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_ctx_sum_r8",
+          "exported": true,
+          "full_norm": 24.9278,
+          "full_norm_ratio": 1.04703,
+          "rank": 8,
+          "svd_eloss": 0.13193,
+          "val": {
+            "loss": 1.02693,
+            "tok_acc": 0.69958
+          }
+        },
+        "d2l_r2a_opfrob_ma_full_sqrt2_r16": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_full_sqrt2_r16",
+          "exported": true,
+          "full_norm": 31.5605,
+          "full_norm_ratio": 1.32562,
+          "rank": 16,
+          "svd_eloss": 8.3e-05,
+          "val": {
+            "loss": 1.03316,
+            "tok_acc": 0.69582
+          }
+        },
+        "d2l_r2a_opfrob_ma_full_sqrt2_r8": {
+          "adapter_dir": "/data/liuchenyu/SkillMerge/work/route4_d2l/adapters/d2l_qwen3_4b/d2l_r2a_opfrob_ma_full_sqrt2_r8",
+          "exported": true,
+          "full_norm": 29.8329,
+          "full_norm_ratio": 1.25305,
+          "rank": 8,
+          "svd_eloss": 0.103465,
+          "val": {
+            "loss": 1.01828,
+            "tok_acc": 0.69942
+          }
+        },
+        "ref_native_concat_r24": {
+          "exported": false,
+          "full_norm": 26.8685,
+          "full_norm_ratio": 1.12854,
+          "rank": 24,
+          "svd_eloss": 0.0,
+          "val": {
+            "loss": 1.03231,
+            "tok_acc": 0.69714
+          }
+        },
+        "ref_opmean_r24": {
+          "exported": false,
+          "full_norm": 22.318,
+          "full_norm_ratio": 0.93741,
+          "rank": 24,
+          "svd_eloss": 0.0,
+          "val": {
+            "loss": 0.98099,
+            "tok_acc": 0.70907
+          }
+        },
+        "ref_opsum_r16": {
+          "exported": false,
+          "full_norm": 22.3163,
+          "full_norm_ratio": 0.93734,
+          "rank": 16,
+          "svd_eloss": 8.3e-05,
+          "val": {
+            "loss": 0.98109,
+            "tok_acc": 0.70921
+          }
+        },
+        "ref_opsum_r8": {
+          "exported": false,
+          "full_norm": 21.0948,
+          "full_norm_ratio": 0.88603,
+          "rank": 8,
+          "svd_eloss": 0.103465,
+          "val": {
+            "loss": 0.98179,
+            "tok_acc": 0.70877
+          }
+        }
+      }
+    }
+  },
+  "created_at": "2026-12-20 02:36:11",
+  "elapsed_s": 198.7,
+  "eval_items_json": "/data/liuchenyu/SkillMerge/work/route4_d2l/logs/eval_items_route4_sqrt2.json"
+}

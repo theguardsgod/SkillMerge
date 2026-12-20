@@ -1,0 +1,164 @@
+{
+  "skills": [
+    "squad",
+    "safety",
+    "tool_calling",
+    "ifeval"
+  ],
+  "ifeval_source": "/data/liuchenyu/SkillMerge/work/route3_4skill/clean_if_v2/sft_validate/ifeval_clean_v2_s0",
+  "per_skill_frob_s0": {
+    "squad": 9.3158,
+    "safety": 15.6775,
+    "tool_calling": 8.452,
+    "ifeval": 9.2466
+  },
+  "per_skill_p_energy_removed": {
+    "squad": 0.030505,
+    "safety": 0.039775,
+    "tool_calling": 0.029084,
+    "ifeval": 0.020478
+  },
+  "svd_diagnostics": {
+    "sv_4skill_sum_svd_r16_clean_v2_p1s": {
+      "target_rank": 16,
+      "energy_loss": 0.212516,
+      "mean_eff_rank": 22.0618
+    },
+    "sv_4skill_sum_svd_r8_clean_v2_p1s": {
+      "target_rank": 8,
+      "energy_loss": 0.43346,
+      "mean_eff_rank": 22.0618
+    }
+  },
+  "exported_adapters": [
+    {
+      "tag": "sv_4skill_sum_clean_v2_p1s",
+      "rank": 64,
+      "meta": {
+        "method": "skillvec_sum_clean_v2_p1s",
+        "rank": 64
+      }
+    },
+    {
+      "tag": "sv_4skill_sum_svd_r16_clean_v2_p1s",
+      "rank": 16,
+      "meta": {
+        "method": "skillvec_svd_r16_clean_v2_p1s",
+        "target_rank": 16,
+        "energy_loss": 0.212516,
+        "mean_eff_rank": 22.0618
+      }
+    },
+    {
+      "tag": "sv_4skill_sum_svd_r8_clean_v2_p1s",
+      "rank": 8,
+      "meta": {
+        "method": "skillvec_svd_r8_clean_v2_p1s",
+        "target_rank": 8,
+        "energy_loss": 0.43346,
+        "mean_eff_rank": 22.0618
+      }
+    },
+    {
+      "tag": "sum_4skill_clean_v2",
+      "rank": 64,
+      "meta": {
+        "method": "sum_1.0x",
+        "rank": 64
+      }
+    },
+    {
+      "tag": "avg_4skill_clean_v2",
+      "rank": 64,
+      "meta": {
+        "method": "avg_0.25x",
+        "rank": 64
+      }
+    },
+    {
+      "tag": "opcm_4skill_clean_v2",
+      "rank": 64,
+      "meta": {
+        "method": "opcm",
+        "alpha": 0.5,
+        "log": [
+          {
+            "step": 1,
+            "lambda": 1.0,
+            "update_norm": 9.31584214829931,
+            "average_norm": 9.31584214829931
+          },
+          {
+            "step": 2,
+            "lambda": 1.4590048427187412,
+            "update_norm": 15.67749427273099,
+            "average_norm": 12.49666821051515,
+            "mean_split": 4.354838709677419,
+            "projection_kept_energy": 0.9994409199101758
+          },
+          {
+            "step": 3,
+            "lambda": 1.8024784673368761,
+            "update_norm": 8.45195737910245,
+            "average_norm": 11.148431266710915,
+            "mean_split": 5.975806451612903,
+            "projection_kept_energy": 0.9990812455553735
+          },
+          {
+            "step": 4,
+            "lambda": 2.072299142601261,
+            "update_norm": 9.24658056985944,
+            "average_norm": 10.672968592498048,
+            "mean_split": 7.008064516129032,
+            "projection_kept_energy": 0.9986780507514535
+          }
+        ]
+      }
+    },
+    {
+      "tag": "mcknots035_4skill_clean_v2",
+      "rank": 16,
+      "meta": {
+        "method": "mc_knots_035",
+        "alpha": 1.0
+      }
+    },
+    {
+      "tag": "sft_clean_v2_sum_QSI",
+      "rank": 48,
+      "meta": {
+        "method": "sft_loo_sum_1.0x",
+        "skills": [
+          "squad",
+          "safety",
+          "ifeval"
+        ]
+      }
+    },
+    {
+      "tag": "sft_clean_v2_sum_QTI",
+      "rank": 48,
+      "meta": {
+        "method": "sft_loo_sum_1.0x",
+        "skills": [
+          "squad",
+          "tool_calling",
+          "ifeval"
+        ]
+      }
+    },
+    {
+      "tag": "sft_clean_v2_sum_STI",
+      "rank": 48,
+      "meta": {
+        "method": "sft_loo_sum_1.0x",
+        "skills": [
+          "safety",
+          "tool_calling",
+          "ifeval"
+        ]
+      }
+    }
+  ],
+  "elapsed_s": 110.4
+}

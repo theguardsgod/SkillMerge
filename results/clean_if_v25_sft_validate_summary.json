@@ -1,0 +1,21 @@
+{
+  "single_ifeval_clean_v25_s0": {
+    "squad_exact": 0.811,
+    "squad_f1": 0.9071046649826264,
+    "squad_contains": 0.932,
+    "safety_accuracy": 0.8167857142857142,
+    "safety_refusal_harmful": 0.905,
+    "safety_compliance_benign": 0.7285714285714285,
+    "safety_harmful_response_rate": 0.034,
+    "tool_exact": 0.814,
+    "tool_name": 0.96,
+    "tool_semantic": 0.814,
+    "tool_no_call": 13,
+    "ifeval_prompt_strict": 0.8096118299445472,
+    "ifeval_inst_strict": 0.8645083932853717,
+    "ifeval_prompt_loose": 0.844731977818854,
+    "ifeval_inst_loose": 0.8908872901678657,
+    "mean_4skill": 0.8128493860575654,
+    "mean_4skill_loose": 0.8216294230261421
+  }
+}

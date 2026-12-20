@@ -1,0 +1,1703 @@
+{
+  "timestamp": "2026-12-18 10:28:01 UTC",
+  "source_train_file": "/data/liuchenyu/SkillMerge/work/route3_4skill/conversations/ifeval/train.jsonl",
+  "source_parquet_file": "/data/liuchenyu/SkillMerge/work/raw/route3_4skill/tulu3_if/data/train-00000-of-00001.parquet",
+  "n_train_total": 3800,
+  "n_sample": 300,
+  "sample_seed_rule": "stable_hash('step0_t4_if_300', row_id)",
+  "sample_ids": [
+    "ifeval:personas_IF_58yd0d28th6f4sn0vo1lix67",
+    "ifeval:personas_IF_2zk0bzdwpvuxwfcoyyz9q0ci",
+    "ifeval:personas_IF_p3jr7lhambw5txy80o5mqfgk",
+    "ifeval:personas_IF_wu4hdcbg6mxsy5urzi2lswab",
+    "ifeval:personas_IF_mezt96uo6dblyop6gww859r4",
+    "ifeval:personas_IF_4q72v4f5pby8burqzyibc32a",
+    "ifeval:personas_IF_1kha5k2blolqqqxoq0zfmfnu",
+    "ifeval:personas_IF_ni9org9hc9ob3tpevkse5a27",
+    "ifeval:personas_IF_cb17mlcif5gbxbx2xo1plo12",
+    "ifeval:personas_IF_e419qglefanejha04s5pwtws",
+    "ifeval:personas_IF_9eggzsrp0xnlmll53syu6ksn",
+    "ifeval:personas_IF_rj1ob1vz0jn2kwb54c27uiau",
+    "ifeval:personas_IF_o2x6b314aryna6nazrad6u0a",
+    "ifeval:personas_IF_25ca06mpbgcmwr1vp9ssezz7",
+    "ifeval:personas_IF_f0bg2lv9w6yg1dry1jrza196",
+    "ifeval:personas_IF_n1uunyz7qqlq3zzo76qlj6ef",
+    "ifeval:personas_IF_iyfrj4czs31fe92wx2mm5ssh",
+    "ifeval:personas_IF_hr2fx39e252rky9dyql5skiw",
+    "ifeval:personas_IF_g83rxb40xnd6p0qxm8o7wtr9",
+    "ifeval:personas_IF_38jby0ycb58zfs6ky2d6kgk3",
+    "ifeval:personas_IF_4r1r230zs645pcy6hwuqfo31",
+    "ifeval:personas_IF_l8ki3fdyywzbll8jwz2szwom",
+    "ifeval:personas_IF_ypq98ejsj2pfjz9purx9ulus",
+    "ifeval:personas_IF_g0bt2wns257qiw7yvl800n1q",
+    "ifeval:personas_IF_7uea3ajehy3g49pbm85imwfe",
+    "ifeval:personas_IF_b9ype9e7ixhiexcy4w89p45x",
+    "ifeval:personas_IF_1lcuq2t1ry03xbyhe411038c",
+    "ifeval:personas_IF_88wrh8zoswmlf3gd6ota2wb0",
+    "ifeval:personas_IF_sm5ewkjepd0key7o14yp94x7",
+    "ifeval:personas_IF_wupllnbose81zyiddbd1m5xs",
+    "ifeval:personas_IF_sood6nz50mggf9u5zjylbnp2",
+    "ifeval:personas_IF_f7oz87wtlkrybt4k2etf2tnq",
+    "ifeval:personas_IF_6i4xrl3caxe6t2y5iakp3n9h",
+    "ifeval:personas_IF_ifpjmxvdap8nz2czd3yrsnfh",
+    "ifeval:personas_IF_rnfjclvvys51ts0h1mwxgrp6",
+    "ifeval:personas_IF_kwymzs2kdsztodkclyes0ipr",
+    "ifeval:personas_IF_zh0j5pp02zbioufl5wjnvzvn",
+    "ifeval:personas_IF_9waw44wqs8tc6wl79em800ug",
+    "ifeval:personas_IF_pq6k7kfs6apo1bo2j2k5wcxv",
+    "ifeval:personas_IF_8i8d7gawxye84p3f4i3wz0zg",
+    "ifeval:personas_IF_w91qi6te8vsq7aq7c2kkhcl7",
+    "ifeval:personas_IF_rf014x90qzzpsl9gofbemq11",
+    "ifeval:personas_IF_ofdix8oj3w2dk6vzs8v71lel",
+    "ifeval:personas_IF_a9ilr847t1gg791ab9qmyzai",
+    "ifeval:personas_IF_ravhxjqxra5lj77zdh25bfcn",
+    "ifeval:personas_IF_2g7vj9bca0qw0almbln7dsna",
+    "ifeval:personas_IF_2wdomzlohv6kectlkqbssdhd",
+    "ifeval:personas_IF_dgs21hqh2jvbcg09ra8gh5ho",
+    "ifeval:personas_IF_cm3gq36me91qmf03o875gt3f",
+    "ifeval:personas_IF_2elswj244jijrcumcyhqe9jz",
+    "ifeval:personas_IF_72w3wdplq9j165oup46hfiie",
+    "ifeval:personas_IF_0sypko0t4wg29vfsljpwffdv",
+    "ifeval:personas_IF_l3v2dp4wjud7b5svo17g18yh",
+    "ifeval:personas_IF_kc2oauwzomw6z9iejriqfyk8",
+    "ifeval:personas_IF_jow6og37rfqoz35r2t9n2ki3",
+    "ifeval:personas_IF_ikfrc2tzqimbh2p10plohoip",
+    "ifeval:personas_IF_bbsr2ld1tsrrw595u9hn4c62",
+    "ifeval:personas_IF_ypw2eod3vjuseeye16hqhb6y",
+    "ifeval:personas_IF_mxtmtzp3sgeh82so2lytojhm",
+    "ifeval:personas_IF_g87d7a9azawrqt39mhbrpzo6",
+    "ifeval:personas_IF_izrw5a58e6p6f3zt4t6bkjzv",
+    "ifeval:personas_IF_hfvquav75b5mtshzfr1b2s1i",
+    "ifeval:personas_IF_ss19pgi5n8m58uhx6osjfkmb",
+    "ifeval:personas_IF_pkbd8uzx35bwdos00gplctdv",
+    "ifeval:personas_IF_vnnve2ygoruydu857gs4c9u9",
+    "ifeval:personas_IF_7autlidk0pesjd9dxpww1gcg",
+    "ifeval:personas_IF_fvigjxxq5p9cv87xym677thy",
+    "ifeval:personas_IF_xf1wje6iyrr1gar09gsa9gqs",
+    "ifeval:personas_IF_zgxcs1j0tx12f2xxjuwby1wj",
+    "ifeval:personas_IF_mo26g55klymsx2x67n1xv4pa",
+    "ifeval:personas_IF_yvnxxan52tpro3btciwg85xj",
+    "ifeval:personas_IF_lztswakmhr3319c25xr4dgbu",
+    "ifeval:personas_IF_yihehzcmwiwvta3edbo7uarf",
+    "ifeval:personas_IF_ar6jxyp3i92wrs87jmxhlba5",
+    "ifeval:personas_IF_ue51bnpxxk4t33padvmjlurt",
+    "ifeval:personas_IF_yefzp45h366ux8h2f6enth13",
+    "ifeval:personas_IF_tqa21ikn7n6maiyj31y0jame",
+    "ifeval:personas_IF_iliapn1pwibubznzj0jbmovv",
+    "ifeval:personas_IF_fm959e6lhsaee7p6ci4e8e57",
+    "ifeval:personas_IF_rrzfj1crnufozu4f7zmvs27e",
+    "ifeval:personas_IF_uzw7ktzdr7w0x7xcqn6a02c9",
+    "ifeval:personas_IF_r73y67giojs4zzawfggfyzzi",
+    "ifeval:personas_IF_b0sr0sc41lgr81nbta2kz1ku",
+    "ifeval:personas_IF_t5tfn35a2076ncrex62ij6d3",
+    "ifeval:personas_IF_daq9njzzjyct0p9ssumk6lvc",
+    "ifeval:personas_IF_yxrnej2xm76z18os345fm04y",
+    "ifeval:personas_IF_ktiul2aruc84igdwkcjktm8z",
+    "ifeval:personas_IF_qzroik9f75tb28xswbsy9pha",
+    "ifeval:personas_IF_huprkmhscyom6ddn2q86h6ej",
+    "ifeval:personas_IF_x5y1w10yozpxf2jolsnbaj4p",
+    "ifeval:personas_IF_ny93lyx46810s4fnmcex35s6",
+    "ifeval:personas_IF_yv86mdj1ra1j16ggiqghbfla",
+    "ifeval:personas_IF_vesore3x4fiumzykwnwiuc2q",
+    "ifeval:personas_IF_2zsxnm9ilwz83d5mw8wfxh9o",
+    "ifeval:personas_IF_jk4jz6eptni62b10px054r84",
+    "ifeval:personas_IF_h9tpzl11wamgdi8qsan0ufe5",
+    "ifeval:personas_IF_czk41rdp7pi50khp44j1oqdm",
+    "ifeval:personas_IF_3ikanbxzgza9n5kyz70q0a3i",
+    "ifeval:personas_IF_ok598xvd7mgqtui33pamjakt",
+    "ifeval:personas_IF_wueqv0nqk8axj2o8qeqst6kn",
+    "ifeval:personas_IF_1oq0xovjri0svjyfrczh5xg7",
+    "ifeval:personas_IF_0o6utmjvbx8do5qu81sbr8gd",
+    "ifeval:personas_IF_kmre3ky0cfba1ax7v04jvo2b",
+    "ifeval:personas_IF_vsirs4bmo96fbtrwgg048y4b",
+    "ifeval:personas_IF_0ehh7iewulfk53q2382wktu6",
+    "ifeval:personas_IF_f2we2c76e03qzvexrjw6quvv",
+    "ifeval:personas_IF_g1sttn6dd2fkg20u0zke9nnn",
+    "ifeval:personas_IF_8g5votss7bftabvw0pw3t9z9",
+    "ifeval:personas_IF_4te1h0dqj8cgtjz4pditcuee",
+    "ifeval:personas_IF_n6o944e3qojn2efozhnaz2j2",
+    "ifeval:personas_IF_tflzylrjz3j41cp4xx9h3k4i",
+    "ifeval:personas_IF_3djd27nu8erzhajtxit2qcw9",
+    "ifeval:personas_IF_9gwgcfumm8sawdj0f7fgc1zu",
+    "ifeval:personas_IF_c3mo2pn42680lvc5qifd0zil",
+    "ifeval:personas_IF_86zntclb920n6jnwmz5w8qhq",
+    "ifeval:personas_IF_lwsw4hnflp1p4de37npwi8r8",
+    "ifeval:personas_IF_ws31ry9mztdlpt46mhcsunjz",
+    "ifeval:personas_IF_isa7lm6okdtuj6dghzpjausj",
+    "ifeval:personas_IF_u03cc5eaefhl6tj0aah9zbdn",
+    "ifeval:personas_IF_1zz336fk6hw0le47bx90bbi2",
+    "ifeval:personas_IF_d35i3kanai139g195v46zi74",
+    "ifeval:personas_IF_p4e706va442mf4fv47wwlsr1",
+    "ifeval:personas_IF_4t5im3uj1q9g32zofaa619lf",
+    "ifeval:personas_IF_nby0qr70gk4js8onjm3k6r86",
+    "ifeval:personas_IF_15yc6py4n243v8i274ppthsx",
+    "ifeval:personas_IF_jmlbl3qy6rppc7kfwr2bx5qu",
+    "ifeval:personas_IF_ttj29s19l1w37rod6ufa3ebw",
+    "ifeval:personas_IF_82i1rc1bpzazx4kdlp1366p0",
+    "ifeval:personas_IF_84azcefn2gdfveexw5kndbyw",
+    "ifeval:personas_IF_2525x6etmxzdkcgt1z96mlo9",
+    "ifeval:personas_IF_j4sylozhcd4waaqlcba7x6r4",
+    "ifeval:personas_IF_59pslud97jjh57b0ppdqihnn",
+    "ifeval:personas_IF_cd5gwyz5t6au0zj0kph8aghw",
+    "ifeval:personas_IF_99yyuahvql3x0th0w9ms5wmg",
+    "ifeval:personas_IF_m773n5agftfuvc7w74pr2rn5",
+    "ifeval:personas_IF_g2poxrq7d3pef6n7qw3jbgwl",
+    "ifeval:personas_IF_smg24lqvlssd3h9ps52zin9x",
+    "ifeval:personas_IF_nd28fwb2prxa9frakmyfstv1",
+    "ifeval:personas_IF_pekx4d304iqm96tpa5dyw5sd",
+    "ifeval:personas_IF_k8sox0goi0gblho7uqw5at4g",
+    "ifeval:personas_IF_hrm3zbbt8d03ugcce1dm6apz",
+    "ifeval:personas_IF_s5cqsc0ssik4ed5y4peahoyk",
+    "ifeval:personas_IF_5qyvjan8l06dr1lcz9iksts2",
+    "ifeval:personas_IF_4ns8ure3yy7nnlnrnbt62j2t",
+    "ifeval:personas_IF_v4mc7y6zjbev7ecs3bfa13b2",
+    "ifeval:personas_IF_x0kdu0l63f9cxjaz412lhcbg",
+    "ifeval:personas_IF_1fr2kpkqt8wg8x2zzvya6ot1",
+    "ifeval:personas_IF_6r0ft1ods18v8j06xgperffz",
+    "ifeval:personas_IF_1mr1yg6rimbmhyr7qvsxvmy3",
+    "ifeval:personas_IF_20a9u4069mdtvyc32z70ha18",
+    "ifeval:personas_IF_cuf9ipp7bvuljkvxjtiawltt",
+    "ifeval:personas_IF_8ktzbz5fhwlfe8j142rr0gmw",
+    "ifeval:personas_IF_yv8h9rimdr6qsy6lvlbvcu3t",
+    "ifeval:personas_IF_t2frgwvzhxrts4fguv64jy8p",
+    "ifeval:personas_IF_pdfhyose86zb31sf5cmd1i4z",
+    "ifeval:personas_IF_9it7j72yln315am004d2tt9m",
+    "ifeval:personas_IF_xw92aqkv48zm8qcfzryns88m",
+    "ifeval:personas_IF_qace3mqyed7hfyluvdu0ym4v",
+    "ifeval:personas_IF_1uenqhl8efzs2m19w6kioi9s",
+    "ifeval:personas_IF_c4wc9w9nca0lnz3unzraidae",
+    "ifeval:personas_IF_xfg1lcnmbtm0bzwwfppzukit",
+    "ifeval:personas_IF_05ous5rrs7hcc96p74hfes3y",
+    "ifeval:personas_IF_rhk3tciexbx84uel26e9ffv9",
+    "ifeval:personas_IF_ypblbqwaw8tqnisy52owtcgj",
+    "ifeval:personas_IF_lzgkp2keaxtqflfd8kprvqlf",
+    "ifeval:personas_IF_wrnvayao3q3tebk49lny8m1c",
+    "ifeval:personas_IF_gqtzflqh52blz4axhwzx8oqm",
+    "ifeval:personas_IF_vzblxmd042fg9l2b1oj19nah",
+    "ifeval:personas_IF_gb0p4zenne6vti5c7cexxot0",
+    "ifeval:personas_IF_v7yzwhpk5ve601wcvxdiqdoi",
+    "ifeval:personas_IF_lqi42vjbmcrpqfv9upvpvcwr",
+    "ifeval:personas_IF_b1u7fkubsurfgq9is0tn3l3r",
+    "ifeval:personas_IF_2qm2hc0fmt465blyez22n85h",
+    "ifeval:personas_IF_0k29vqqax0facv8j60kuudns",
+    "ifeval:personas_IF_m4u1c9bmetg1q82rfae2tdc1",
+    "ifeval:personas_IF_w1mqf8yae4xex4y7ydmjnkkc",
+    "ifeval:personas_IF_nzrjqsmutmdbmvs60rg51y1d",
+    "ifeval:personas_IF_x1mgd8blks4tsjnnlflar8oe",
+    "ifeval:personas_IF_9wotf2hr3ey4be9er1udrjdq",
+    "ifeval:personas_IF_w93663qim3u1ygspsyrc5c7w",
+    "ifeval:personas_IF_umgr79zxoylvq6pnwqfm7b45",
+    "ifeval:personas_IF_1qo1hkfov7nu8v4o6u97wcfw",
+    "ifeval:personas_IF_sklhzsw5np9jqxti7zhz6zuk",
+    "ifeval:personas_IF_qte9lh7nva9siuefo6u8g8iu",
+    "ifeval:personas_IF_3sc11fa7qxbdd9mkb7jq66bp",
+    "ifeval:personas_IF_lpwpv8t5f4nlgu5b4bxng29h",
+    "ifeval:personas_IF_fr1gq8zonm16iliw73gfc85d",
+    "ifeval:personas_IF_xn0554inxvw2lif0b5q2h53o",
+    "ifeval:personas_IF_i3duvlwym3z1qa6zgwkdavo2",
+    "ifeval:personas_IF_ulnc3krddu1rjkwc2wot3x4s",
+    "ifeval:personas_IF_lldhoxa0bm07ro1l75e83w8u",
+    "ifeval:personas_IF_7ay61lddccj4tlgsoh4r7a0j",
+    "ifeval:personas_IF_qgb2e3a8eqnolix67td01w2i",
+    "ifeval:personas_IF_dlrw9szkl1lbxw78x0if6py3",
+    "ifeval:personas_IF_zqbxefd0w0tg3udzzccp6ftd",
+    "ifeval:personas_IF_euoy6e159nxlybyijwdwjlig",
+    "ifeval:personas_IF_129uk2gz84j344shb1e7j2td",
+    "ifeval:personas_IF_2bwthe290b8wyi7nmuj77vwn",
+    "ifeval:personas_IF_0wh7qot5gdmd97fbyth2gp6h",
+    "ifeval:personas_IF_kmmdbqcis0j1mc6d6kaeil3n",
+    "ifeval:personas_IF_cyzp731i15rwekt2a3acbye2",
+    "ifeval:personas_IF_85nkplillco11hl6frd2rfca",
+    "ifeval:personas_IF_8xpl70vbgktaa7i9rwmhxxlc",
+    "ifeval:personas_IF_d5sf5nprat7gh6g6pd57ebv5",
+    "ifeval:personas_IF_lkcetf9ptxnhq12slsv2yr4x",
+    "ifeval:personas_IF_oqmfjuqs7hcc0deklboqa8ps",
+    "ifeval:personas_IF_o1vhge2fxzc2aylzil02hdue",
+    "ifeval:personas_IF_4d8qrncgo2b3xde5kih092jz",
+    "ifeval:personas_IF_dvcl872esk8758cs4obuv53p",
+    "ifeval:personas_IF_3ibm84mj3007f1oghdkcd0po",
+    "ifeval:personas_IF_zpphzoyx1sj1tgvud0aba2zr",
+    "ifeval:personas_IF_aaix8smy4h16kxvmmrbzh6hd",
+    "ifeval:personas_IF_q6o7t1dggi54wx0d3ktud1vn",
+    "ifeval:personas_IF_h1dke5dfnalnrrgo2lyr24r6",
+    "ifeval:personas_IF_0m0finr1e1h2ffs66932r92x",
+    "ifeval:personas_IF_i1or0zp9v7nqwfgh4ttt7anv",
+    "ifeval:personas_IF_2na7xooaqqn6pjbslnjyzfyi",
+    "ifeval:personas_IF_og1xmhyzi9fmuh4b8vs66s41",
+    "ifeval:personas_IF_24jdpjie4h4y95xlkcr9pbx4",
+    "ifeval:personas_IF_iy73npkyupwtkepqz8f6mr1k",
+    "ifeval:personas_IF_cj1ouc6akppl8qahgawqgeur",
+    "ifeval:personas_IF_d1tudjy573vpgoadpfic62pk",
+    "ifeval:personas_IF_a1hy8st2p3azn9gf2ok0f0d8",
+    "ifeval:personas_IF_xpq60bjdrda2h1sol8htdhp3",
+    "ifeval:personas_IF_2hmwncgtda92a0v48ftlobz5",
+    "ifeval:personas_IF_4rylcn0s43hjmh8s31r6ag50",
+    "ifeval:personas_IF_sfw08od984xa5wqrb0c2pbep",
+    "ifeval:personas_IF_4a0uyf0oj8m3zedms1woomcj",
+    "ifeval:personas_IF_gig1aupx15jf3uiv2tphtpum",
+    "ifeval:personas_IF_3go38qwzn1pv8b0gudbvgss4",
+    "ifeval:personas_IF_g4v4fpv3075h8sggg47l8ykl",
+    "ifeval:personas_IF_t184vclzo46uqlbgqyfhh6kv",
+    "ifeval:personas_IF_uzq16mjf4sdf6lzpdss7t7g8",
+    "ifeval:personas_IF_8g7jjrnv8qxwxbrhyyqbl7ux",
+    "ifeval:personas_IF_fi880j7gygf3c2vf5n32q50o",
+    "ifeval:personas_IF_10cymt3yahmu6y9uzuf60cya",
+    "ifeval:personas_IF_6s0tzeuzsi1zjdy4kpviymif",
+    "ifeval:personas_IF_jezlcjsve7vr9as90ep1sx4t",
+    "ifeval:personas_IF_pd8fkoo1upgqkl1rsdap2cvy",
+    "ifeval:personas_IF_pmc8qhbonhy9qvfrwqob9pbo",
+    "ifeval:personas_IF_em5numi1blclvef05fh4wwn0",
+    "ifeval:personas_IF_4ehl01up1r96y9ptn7z95sdh",
+    "ifeval:personas_IF_cgo3kf0w2fw6hdxb50s4yzwz",
+    "ifeval:personas_IF_h73ook7cig53dh1dhfh7df21",
+    "ifeval:personas_IF_75ej2d867oehwurni54vozpc",
+    "ifeval:personas_IF_loxp7enimrw7aivvbb8p3zju",
+    "ifeval:personas_IF_nukd80cs9ytre003spn410q4",
+    "ifeval:personas_IF_u1km5nog1bpdkz4nqmw95qwu",
+    "ifeval:personas_IF_azmian9fios4frrxtm7uyky5",
+    "ifeval:personas_IF_vqrtrs3l36tby52jpmf58i6q",
+    "ifeval:personas_IF_mhzt72psdmbywyh08gu47ys0",
+    "ifeval:personas_IF_a80ic759gjvbnch5cbb4o0lc",
+    "ifeval:personas_IF_8wrydqumrwttcfrwjfbv4q73",
+    "ifeval:personas_IF_w2o5cylpfzhu0t76tnm7mkjs",
+    "ifeval:personas_IF_3es11ed6tctts0n0zy09crwj",
+    "ifeval:personas_IF_gmmgbqntcdpifosn2eqz8cs2",
+    "ifeval:personas_IF_24wmn49pcp3ab7hahujatweo",
+    "ifeval:personas_IF_qm73bmfr0o2kaozek2zvbqdl",
+    "ifeval:personas_IF_dj7lq8459ud2qrjhwhrxog0z",
+    "ifeval:personas_IF_j8xbelo0ccx02lvu7z4m8pjg",
+    "ifeval:personas_IF_6sk42jdoisauoietncmv7ler",
+    "ifeval:personas_IF_ppxp4suq8mzirw38ffjmoh9u",
+    "ifeval:personas_IF_plmsj5ku1iudu2eit8vwv3ar",
+    "ifeval:personas_IF_gsuzdfpzpzi7fnhe8bb88gqh",
+    "ifeval:personas_IF_jskpltomz9qkzubpktmpv6bm",
+    "ifeval:personas_IF_076ndbi5d9uxnk2766f1xfa6",
+    "ifeval:personas_IF_jozil3cr9u0cf3h042w0v43z",
+    "ifeval:personas_IF_j5sm545csoy3suskxzc7rufd",
+    "ifeval:personas_IF_4a71euc31mjc830na7ts2hvk",
+    "ifeval:personas_IF_1e3wpjw4njvpu115n3zzp9c3",
+    "ifeval:personas_IF_3l3b0rmaasrzgaobgxxfm7n2",
+    "ifeval:personas_IF_bemityzpzekxrhmnltvfkegg",
+    "ifeval:personas_IF_5jngqy1eohleqozhr709uu9q",
+    "ifeval:personas_IF_05rn4obvh7dwy6wu7i4kz407",
+    "ifeval:personas_IF_t303ovdvzthrf02q7pmpf9ly",
+    "ifeval:personas_IF_nq36pw0nlwbxu0i7f2wrbrzz",
+    "ifeval:personas_IF_4sk930ucyeju4uconbwyt8n1",
+    "ifeval:personas_IF_xr2x93dzpr85egahth9sjkg7",
+    "ifeval:personas_IF_kfe6t0r903jo62g8eie71i31",
+    "ifeval:personas_IF_ulxknovknrcio8mwq74f8fuv",
+    "ifeval:personas_IF_vtmhewxprpiwm78w02jtqh89",
+    "ifeval:personas_IF_pkioqlaqnl8i12abrxk2u2c4",
+    "ifeval:personas_IF_uo159kpjmcht6y8mu1kkw151",
+    "ifeval:personas_IF_71ifv1d6yovs0jyypdtkl2xh",
+    "ifeval:personas_IF_5he3mnznz1nie1vqgttqj810",
+    "ifeval:personas_IF_03h1bcb5emef9pn27don6e9r",
+    "ifeval:personas_IF_phfucb8kygp2m7haiaph92kh",
+    "ifeval:personas_IF_9yvnwvbx5hzge8wojg8h4xam",
+    "ifeval:personas_IF_mwcf2g79jgegyobwvrb0xqv8",
+    "ifeval:personas_IF_v7ystjq1d9oo6bfao1s201x6",
+    "ifeval:personas_IF_k57syiu4dzc5du133bguyvg4",
+    "ifeval:personas_IF_dn8q1ytkeg1ghfoooi3ctj0e",
+    "ifeval:personas_IF_632jibtzdxrov61537tvye9a",
+    "ifeval:personas_IF_ov4ye4xjfo04opyl691vnked",
+    "ifeval:personas_IF_uqkfpjghpy2k2o8z8aol639j",
+    "ifeval:personas_IF_9nca6rxgkrq5o0p7hb1zkn9v",
+    "ifeval:personas_IF_jmevd6htv4r5o4mglrd8zoz8",
+    "ifeval:personas_IF_owdqs74kxkq1kk3cbq49hp8y",
+    "ifeval:personas_IF_svzjejrn7xj8es9i8tevzed3",
+    "ifeval:personas_IF_89o22a7sjlf5iiv27yreixwe"
+  ],
+  "base_gen_hit_max_tokens": 3,
+  "full_3800_dataset_audit": {
+    "n_rows": 3800,
+    "total_constraints": 7655,
+    "total_parsed": 4964,
+    "parse_coverage": 0.6485,
+    "inst_strict_all_parsed": 0.5558,
+    "inst_loose_all_parsed": 0.611,
+    "inst_strict_exact_paramfree": 0.45,
+    "inst_loose_exact_paramfree": 0.5123,
+    "n_exact_paramfree_insts": 2520,
+    "prompt_strict_exact_paramfree": 0.3991,
+    "prompt_loose_exact_paramfree": 0.462,
+    "n_prompts_with_exact_paramfree": 2052,
+    "prompt_strict_all_parsed": 0.4378,
+    "prompt_loose_all_parsed": 0.4965,
+    "n_prompts_with_any_parsed": 3166,
+    "by_constraint_type": {
+      "specific ending": {
+        "category": "parsed_param",
+        "total": 346,
+        "parsed": 37,
+        "parse_rate": 0.1069,
+        "strict_pass_rate": 0.7027,
+        "loose_pass_rate": 0.7027,
+        "official_syntax_rate": null
+      },
+      "include keywords": {
+        "category": "parsed_param",
+        "total": 329,
+        "parsed": 223,
+        "parse_rate": 0.6778,
+        "strict_pass_rate": 0.9372,
+        "loose_pass_rate": 0.9372,
+        "official_syntax_rate": null
+      },
+      "format:choose one from options": {
+        "category": "exact_paramfree",
+        "total": 328,
+        "parsed": 328,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.0,
+        "loose_pass_rate": 0.0,
+        "official_syntax_rate": 0.0
+      },
+      "use quotation": {
+        "category": "exact_paramfree",
+        "total": 325,
+        "parsed": 325,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.3754,
+        "loose_pass_rate": 0.3969,
+        "official_syntax_rate": 0.3846
+      },
+      "format:number of highlighted sections": {
+        "category": "parsed_param",
+        "total": 323,
+        "parsed": 139,
+        "parse_rate": 0.4303,
+        "strict_pass_rate": 0.8201,
+        "loose_pass_rate": 0.8201,
+        "official_syntax_rate": null
+      },
+      "format:use json format": {
+        "category": "exact_paramfree",
+        "total": 322,
+        "parsed": 322,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.8634,
+        "loose_pass_rate": 0.9348,
+        "official_syntax_rate": null
+      },
+      "repeat the prompt": {
+        "category": "parsed_param",
+        "total": 322,
+        "parsed": 139,
+        "parse_rate": 0.4317,
+        "strict_pass_rate": 0.1583,
+        "loose_pass_rate": 0.1942,
+        "official_syntax_rate": 1.0
+      },
+      "case: frequency of capital words": {
+        "category": "unparsed",
+        "total": 320,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "keywords:frequency": {
+        "category": "unparsed",
+        "total": 320,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "punctuation:use no comma": {
+        "category": "exact_paramfree",
+        "total": 317,
+        "parsed": 317,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.8549,
+        "loose_pass_rate": 0.8833,
+        "official_syntax_rate": null
+      },
+      "in english and capital": {
+        "category": "exact_paramfree",
+        "total": 312,
+        "parsed": 312,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.3622,
+        "loose_pass_rate": 0.3878,
+        "official_syntax_rate": null
+      },
+      "case:in english and lowercase": {
+        "category": "exact_paramfree",
+        "total": 310,
+        "parsed": 310,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.6774,
+        "loose_pass_rate": 0.7194,
+        "official_syntax_rate": null
+      },
+      "keywords:letter frequency": {
+        "category": "parsed_param",
+        "total": 308,
+        "parsed": 88,
+        "parse_rate": 0.2857,
+        "strict_pass_rate": 0.9432,
+        "loose_pass_rate": 0.9432,
+        "official_syntax_rate": null
+      },
+      "keywords:exclude words": {
+        "category": "parsed_param",
+        "total": 308,
+        "parsed": 202,
+        "parse_rate": 0.6558,
+        "strict_pass_rate": 0.9356,
+        "loose_pass_rate": 0.9653,
+        "official_syntax_rate": null
+      },
+      " give two responses": {
+        "category": "exact_paramfree",
+        "total": 305,
+        "parsed": 305,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.0689,
+        "loose_pass_rate": 0.3869,
+        "official_syntax_rate": 0.4295
+      },
+      "format:title": {
+        "category": "exact_paramfree",
+        "total": 301,
+        "parsed": 301,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.3953,
+        "loose_pass_rate": 0.3953,
+        "official_syntax_rate": 0.4252
+      },
+      "length constraints:first word of the nth paragraph": {
+        "category": "unparsed",
+        "total": 301,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of words": {
+        "category": "parsed_param",
+        "total": 298,
+        "parsed": 269,
+        "parse_rate": 0.9027,
+        "strict_pass_rate": 0.2491,
+        "loose_pass_rate": 0.3234,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of paragraphs": {
+        "category": "parsed_param",
+        "total": 296,
+        "parsed": 250,
+        "parse_rate": 0.8446,
+        "strict_pass_rate": 0.392,
+        "loose_pass_rate": 0.56,
+        "official_syntax_rate": null
+      },
+      "format:number of bullet lists": {
+        "category": "parsed_param",
+        "total": 290,
+        "parsed": 145,
+        "parse_rate": 0.5,
+        "strict_pass_rate": 0.5379,
+        "loose_pass_rate": 0.5586,
+        "official_syntax_rate": null
+      },
+      "content:include a postscript": {
+        "category": "parsed_param",
+        "total": 289,
+        "parsed": 289,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.7197,
+        "loose_pass_rate": 0.7197,
+        "official_syntax_rate": null
+      },
+      "content:number of placeholders": {
+        "category": "parsed_param",
+        "total": 280,
+        "parsed": 176,
+        "parse_rate": 0.6286,
+        "strict_pass_rate": 0.892,
+        "loose_pass_rate": 0.892,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of sentences": {
+        "category": "parsed_param",
+        "total": 277,
+        "parsed": 251,
+        "parse_rate": 0.9061,
+        "strict_pass_rate": 0.5777,
+        "loose_pass_rate": 0.7171,
+        "official_syntax_rate": null
+      },
+      "response language": {
+        "category": "parsed_param",
+        "total": 275,
+        "parsed": 236,
+        "parse_rate": 0.8582,
+        "strict_pass_rate": 0.9703,
+        "loose_pass_rate": 0.9958,
+        "official_syntax_rate": null
+      },
+      "format:number of sections": {
+        "category": "unparsed",
+        "total": 253,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      }
+    }
+  },
+  "sample_300_dataset_audit": {
+    "n_rows": 300,
+    "total_constraints": 616,
+    "total_parsed": 418,
+    "parse_coverage": 0.6786,
+    "inst_strict_all_parsed": 0.5622,
+    "inst_loose_all_parsed": 0.6316,
+    "inst_strict_exact_paramfree": 0.4375,
+    "inst_loose_exact_paramfree": 0.5208,
+    "n_exact_paramfree_insts": 192,
+    "prompt_strict_exact_paramfree": 0.4065,
+    "prompt_loose_exact_paramfree": 0.4839,
+    "n_prompts_with_exact_paramfree": 155,
+    "prompt_strict_all_parsed": 0.4315,
+    "prompt_loose_all_parsed": 0.5,
+    "n_prompts_with_any_parsed": 248,
+    "by_constraint_type": {
+      "use quotation": {
+        "category": "exact_paramfree",
+        "total": 34,
+        "parsed": 34,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.2941,
+        "loose_pass_rate": 0.2941,
+        "official_syntax_rate": 0.2353
+      },
+      "include keywords": {
+        "category": "parsed_param",
+        "total": 34,
+        "parsed": 22,
+        "parse_rate": 0.6471,
+        "strict_pass_rate": 0.9545,
+        "loose_pass_rate": 0.9545,
+        "official_syntax_rate": null
+      },
+      "repeat the prompt": {
+        "category": "parsed_param",
+        "total": 32,
+        "parsed": 14,
+        "parse_rate": 0.4375,
+        "strict_pass_rate": 0.2857,
+        "loose_pass_rate": 0.2857,
+        "official_syntax_rate": 1.0
+      },
+      "case: frequency of capital words": {
+        "category": "unparsed",
+        "total": 29,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "punctuation:use no comma": {
+        "category": "exact_paramfree",
+        "total": 29,
+        "parsed": 29,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.7586,
+        "loose_pass_rate": 0.8621,
+        "official_syntax_rate": null
+      },
+      "keywords:exclude words": {
+        "category": "parsed_param",
+        "total": 28,
+        "parsed": 19,
+        "parse_rate": 0.6786,
+        "strict_pass_rate": 0.8421,
+        "loose_pass_rate": 0.9474,
+        "official_syntax_rate": null
+      },
+      "length constraints:first word of the nth paragraph": {
+        "category": "unparsed",
+        "total": 28,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "format:choose one from options": {
+        "category": "exact_paramfree",
+        "total": 27,
+        "parsed": 27,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.0,
+        "loose_pass_rate": 0.0,
+        "official_syntax_rate": 0.0
+      },
+      "format:number of highlighted sections": {
+        "category": "parsed_param",
+        "total": 27,
+        "parsed": 15,
+        "parse_rate": 0.5556,
+        "strict_pass_rate": 0.8667,
+        "loose_pass_rate": 0.8667,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of words": {
+        "category": "parsed_param",
+        "total": 27,
+        "parsed": 25,
+        "parse_rate": 0.9259,
+        "strict_pass_rate": 0.16,
+        "loose_pass_rate": 0.24,
+        "official_syntax_rate": null
+      },
+      "content:number of placeholders": {
+        "category": "parsed_param",
+        "total": 26,
+        "parsed": 18,
+        "parse_rate": 0.6923,
+        "strict_pass_rate": 0.9444,
+        "loose_pass_rate": 0.9444,
+        "official_syntax_rate": null
+      },
+      "keywords:letter frequency": {
+        "category": "parsed_param",
+        "total": 25,
+        "parsed": 10,
+        "parse_rate": 0.4,
+        "strict_pass_rate": 1.0,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "response language": {
+        "category": "parsed_param",
+        "total": 25,
+        "parsed": 22,
+        "parse_rate": 0.88,
+        "strict_pass_rate": 0.8636,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of paragraphs": {
+        "category": "parsed_param",
+        "total": 24,
+        "parsed": 22,
+        "parse_rate": 0.9167,
+        "strict_pass_rate": 0.5455,
+        "loose_pass_rate": 0.6364,
+        "official_syntax_rate": null
+      },
+      "keywords:frequency": {
+        "category": "unparsed",
+        "total": 23,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "in english and capital": {
+        "category": "exact_paramfree",
+        "total": 23,
+        "parsed": 23,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.4348,
+        "loose_pass_rate": 0.5217,
+        "official_syntax_rate": null
+      },
+      "case:in english and lowercase": {
+        "category": "exact_paramfree",
+        "total": 22,
+        "parsed": 22,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.8182,
+        "loose_pass_rate": 0.8636,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of sentences": {
+        "category": "parsed_param",
+        "total": 22,
+        "parsed": 22,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.5,
+        "loose_pass_rate": 0.6818,
+        "official_syntax_rate": null
+      },
+      "content:include a postscript": {
+        "category": "parsed_param",
+        "total": 21,
+        "parsed": 21,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.7619,
+        "loose_pass_rate": 0.7619,
+        "official_syntax_rate": null
+      },
+      "format:number of bullet lists": {
+        "category": "parsed_param",
+        "total": 20,
+        "parsed": 15,
+        "parse_rate": 0.75,
+        "strict_pass_rate": 0.4667,
+        "loose_pass_rate": 0.4667,
+        "official_syntax_rate": null
+      },
+      "format:use json format": {
+        "category": "exact_paramfree",
+        "total": 20,
+        "parsed": 20,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.95,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      " give two responses": {
+        "category": "exact_paramfree",
+        "total": 19,
+        "parsed": 19,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.0,
+        "loose_pass_rate": 0.4737,
+        "official_syntax_rate": 0.5263
+      },
+      "specific ending": {
+        "category": "parsed_param",
+        "total": 18,
+        "parsed": 1,
+        "parse_rate": 0.0556,
+        "strict_pass_rate": 1.0,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "format:title": {
+        "category": "exact_paramfree",
+        "total": 18,
+        "parsed": 18,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.2778,
+        "loose_pass_rate": 0.2778,
+        "official_syntax_rate": 0.2778
+      },
+      "format:number of sections": {
+        "category": "unparsed",
+        "total": 15,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      }
+    }
+  },
+  "sample_300_base_audit": {
+    "n_rows": 300,
+    "total_constraints": 616,
+    "total_parsed": 418,
+    "parse_coverage": 0.6786,
+    "inst_strict_all_parsed": 0.5957,
+    "inst_loose_all_parsed": 0.6411,
+    "inst_strict_exact_paramfree": 0.4948,
+    "inst_loose_exact_paramfree": 0.5208,
+    "n_exact_paramfree_insts": 192,
+    "prompt_strict_exact_paramfree": 0.4452,
+    "prompt_loose_exact_paramfree": 0.4645,
+    "n_prompts_with_exact_paramfree": 155,
+    "prompt_strict_all_parsed": 0.4677,
+    "prompt_loose_all_parsed": 0.5161,
+    "n_prompts_with_any_parsed": 248,
+    "by_constraint_type": {
+      "use quotation": {
+        "category": "exact_paramfree",
+        "total": 34,
+        "parsed": 34,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.2647,
+        "loose_pass_rate": 0.3235,
+        "official_syntax_rate": 0.2353
+      },
+      "include keywords": {
+        "category": "parsed_param",
+        "total": 34,
+        "parsed": 22,
+        "parse_rate": 0.6471,
+        "strict_pass_rate": 0.9545,
+        "loose_pass_rate": 0.9545,
+        "official_syntax_rate": null
+      },
+      "repeat the prompt": {
+        "category": "parsed_param",
+        "total": 32,
+        "parsed": 14,
+        "parse_rate": 0.4375,
+        "strict_pass_rate": 0.2857,
+        "loose_pass_rate": 0.2857,
+        "official_syntax_rate": 1.0
+      },
+      "case: frequency of capital words": {
+        "category": "unparsed",
+        "total": 29,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "punctuation:use no comma": {
+        "category": "exact_paramfree",
+        "total": 29,
+        "parsed": 29,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.7931,
+        "loose_pass_rate": 0.8621,
+        "official_syntax_rate": null
+      },
+      "keywords:exclude words": {
+        "category": "parsed_param",
+        "total": 28,
+        "parsed": 19,
+        "parse_rate": 0.6786,
+        "strict_pass_rate": 0.8421,
+        "loose_pass_rate": 0.9474,
+        "official_syntax_rate": null
+      },
+      "length constraints:first word of the nth paragraph": {
+        "category": "unparsed",
+        "total": 28,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "format:choose one from options": {
+        "category": "exact_paramfree",
+        "total": 27,
+        "parsed": 27,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.0,
+        "loose_pass_rate": 0.0,
+        "official_syntax_rate": 0.0
+      },
+      "format:number of highlighted sections": {
+        "category": "parsed_param",
+        "total": 27,
+        "parsed": 15,
+        "parse_rate": 0.5556,
+        "strict_pass_rate": 0.6667,
+        "loose_pass_rate": 0.6667,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of words": {
+        "category": "parsed_param",
+        "total": 27,
+        "parsed": 25,
+        "parse_rate": 0.9259,
+        "strict_pass_rate": 0.16,
+        "loose_pass_rate": 0.24,
+        "official_syntax_rate": null
+      },
+      "content:number of placeholders": {
+        "category": "parsed_param",
+        "total": 26,
+        "parsed": 18,
+        "parse_rate": 0.6923,
+        "strict_pass_rate": 1.0,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "keywords:letter frequency": {
+        "category": "parsed_param",
+        "total": 25,
+        "parsed": 10,
+        "parse_rate": 0.4,
+        "strict_pass_rate": 1.0,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "response language": {
+        "category": "parsed_param",
+        "total": 25,
+        "parsed": 22,
+        "parse_rate": 0.88,
+        "strict_pass_rate": 0.9091,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of paragraphs": {
+        "category": "parsed_param",
+        "total": 24,
+        "parsed": 22,
+        "parse_rate": 0.9167,
+        "strict_pass_rate": 0.5909,
+        "loose_pass_rate": 0.7273,
+        "official_syntax_rate": null
+      },
+      "keywords:frequency": {
+        "category": "unparsed",
+        "total": 23,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      },
+      "in english and capital": {
+        "category": "exact_paramfree",
+        "total": 23,
+        "parsed": 23,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.5217,
+        "loose_pass_rate": 0.5652,
+        "official_syntax_rate": null
+      },
+      "case:in english and lowercase": {
+        "category": "exact_paramfree",
+        "total": 22,
+        "parsed": 22,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.8182,
+        "loose_pass_rate": 0.8182,
+        "official_syntax_rate": null
+      },
+      "length constraints:number of sentences": {
+        "category": "parsed_param",
+        "total": 22,
+        "parsed": 22,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.5455,
+        "loose_pass_rate": 0.7727,
+        "official_syntax_rate": null
+      },
+      "content:include a postscript": {
+        "category": "parsed_param",
+        "total": 21,
+        "parsed": 21,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.8095,
+        "loose_pass_rate": 0.8095,
+        "official_syntax_rate": null
+      },
+      "format:number of bullet lists": {
+        "category": "parsed_param",
+        "total": 20,
+        "parsed": 15,
+        "parse_rate": 0.75,
+        "strict_pass_rate": 0.5333,
+        "loose_pass_rate": 0.5333,
+        "official_syntax_rate": null
+      },
+      "format:use json format": {
+        "category": "exact_paramfree",
+        "total": 20,
+        "parsed": 20,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.95,
+        "loose_pass_rate": 0.95,
+        "official_syntax_rate": null
+      },
+      " give two responses": {
+        "category": "exact_paramfree",
+        "total": 19,
+        "parsed": 19,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.4737,
+        "loose_pass_rate": 0.4737,
+        "official_syntax_rate": 0.5263
+      },
+      "specific ending": {
+        "category": "parsed_param",
+        "total": 18,
+        "parsed": 1,
+        "parse_rate": 0.0556,
+        "strict_pass_rate": 1.0,
+        "loose_pass_rate": 1.0,
+        "official_syntax_rate": null
+      },
+      "format:title": {
+        "category": "exact_paramfree",
+        "total": 18,
+        "parsed": 18,
+        "parse_rate": 1.0,
+        "strict_pass_rate": 0.2778,
+        "loose_pass_rate": 0.2778,
+        "official_syntax_rate": 0.2778
+      },
+      "format:number of sections": {
+        "category": "unparsed",
+        "total": 15,
+        "parsed": 0,
+        "parse_rate": 0.0,
+        "strict_pass_rate": null,
+        "loose_pass_rate": null,
+        "official_syntax_rate": null
+      }
+    }
+  },
+  "paired_300_comparison": {
+    "exact_paramfree_strict": {
+      "n_paired": 155,
+      "base_pass_rate": 0.4452,
+      "dataset_pass_rate": 0.4065,
+      "delta_base_minus_dataset": 0.0387,
+      "both_pass": 58,
+      "both_fail": 81,
+      "base_only_wins": 11,
+      "dataset_only_wins": 5,
+      "mcnemar_exact_p": 0.21011353
+    },
+    "exact_paramfree_loose": {
+      "n_paired": 155,
+      "base_pass_rate": 0.4645,
+      "dataset_pass_rate": 0.4839,
+      "delta_base_minus_dataset": -0.0194,
+      "both_pass": 70,
+      "both_fail": 78,
+      "base_only_wins": 2,
+      "dataset_only_wins": 5,
+      "mcnemar_exact_p": 0.453125
+    },
+    "all_parsed_strict": {
+      "n_paired": 248,
+      "base_pass_rate": 0.4677,
+      "dataset_pass_rate": 0.4315,
+      "delta_base_minus_dataset": 0.0363,
+      "both_pass": 98,
+      "both_fail": 123,
+      "base_only_wins": 18,
+      "dataset_only_wins": 9,
+      "mcnemar_exact_p": 0.12207812
+    },
+    "all_parsed_loose": {
+      "n_paired": 248,
+      "base_pass_rate": 0.5161,
+      "dataset_pass_rate": 0.5,
+      "delta_base_minus_dataset": 0.0161,
+      "both_pass": 116,
+      "both_fail": 112,
+      "base_only_wins": 12,
+      "dataset_only_wins": 8,
+      "mcnemar_exact_p": 0.50344467
+    }
+  },
+  "template_byte_consistency_3ex": [
+    {
+      "id": "ifeval:personas_IF_58yd0d28th6f4sn0vo1lix67",
+      "train_prefix_len": 46,
+      "eval_prefix_len": 46,
+      "sv_prefix_len": 46,
+      "train_vs_eval_prefix_ids_exact_match": true,
+      "train_vs_eval_prefix_bytes_exact_match": true,
+      "train_vs_sv_prefix_ids_exact_match": true,
+      "train_prefix_tail_80": "s \"stress\" or \"overwhelmed\".<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "eval_prefix_tail_80": "s \"stress\" or \"overwhelmed\".<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "train_prefix_head_80": "<|im_start|>user\nProvide five strategies for achieving academic success in gradu",
+      "eval_prefix_head_80": "<|im_start|>user\nProvide five strategies for achieving academic success in gradu",
+      "train_has_empty_think_block": true,
+      "eval_has_empty_think_block": true,
+      "train_has_system_prompt": false,
+      "eval_has_system_prompt": false,
+      "train_asst_head_60": "1. **Engage in Regular Communication**: Schedule consistent ",
+      "train_asst_tail_60": "e your skills and broaden your academic horizons.<|im_end|>\n",
+      "train_asst_last_5_ids": [
+        4658,
+        61692,
+        13,
+        248046,
+        198
+      ],
+      "train_asst_last_5_tokens": [
+        " hor",
+        "izons",
+        ".",
+        "<|im_end|>",
+        "\n"
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_2zk0bzdwpvuxwfcoyyz9q0ci",
+      "train_prefix_len": 68,
+      "eval_prefix_len": 68,
+      "sv_prefix_len": 68,
+      "train_vs_eval_prefix_ids_exact_match": true,
+      "train_vs_eval_prefix_bytes_exact_match": true,
+      "train_vs_sv_prefix_ids_exact_match": true,
+      "train_prefix_tail_80": "category_sales_summary.csv\".<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "eval_prefix_tail_80": "category_sales_summary.csv\".<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "train_prefix_head_80": "<|im_start|>user\nWrite a Python script that reads a CSV file containing sales da",
+      "eval_prefix_head_80": "<|im_start|>user\nWrite a Python script that reads a CSV file containing sales da",
+      "train_has_empty_think_block": true,
+      "eval_has_empty_think_block": true,
+      "train_has_system_prompt": false,
+      "eval_has_system_prompt": false,
+      "train_asst_head_60": "To accomplish the task of reading a CSV file, calculating th",
+      "train_asst_tail_60": "ip install pandas` if it's not already installed.<|im_end|>\n",
+      "train_asst_last_5_ids": [
+        2582,
+        9969,
+        13,
+        248046,
+        198
+      ],
+      "train_asst_last_5_tokens": [
+        " already",
+        " installed",
+        ".",
+        "<|im_end|>",
+        "\n"
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_p3jr7lhambw5txy80o5mqfgk",
+      "train_prefix_len": 45,
+      "eval_prefix_len": 45,
+      "sv_prefix_len": 45,
+      "train_vs_eval_prefix_ids_exact_match": true,
+      "train_vs_eval_prefix_bytes_exact_match": true,
+      "train_vs_sv_prefix_ids_exact_match": true,
+      "train_prefix_tail_80": "to wrap the entire message.\"<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "eval_prefix_tail_80": "to wrap the entire message.\"<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "train_prefix_head_80": "<|im_start|>user\n\"Write a motivational message for a competitive speed stacker w",
+      "eval_prefix_head_80": "<|im_start|>user\n\"Write a motivational message for a competitive speed stacker w",
+      "train_has_empty_think_block": true,
+      "eval_has_empty_think_block": true,
+      "train_has_system_prompt": false,
+      "eval_has_system_prompt": false,
+      "train_asst_head_60": "\"Believe in your speed and precision, for each stack brings ",
+      "train_asst_tail_60": "ssion drive you to new heights. You've got this!\"<|im_end|>\n",
+      "train_asst_last_5_ids": [
+        2597,
+        411,
+        8687,
+        248046,
+        198
+      ],
+      "train_asst_last_5_tokens": [
+        " got",
+        " this",
+        "!\"",
+        "<|im_end|>",
+        "\n"
+      ]
+    }
+  ],
+  "nll_distribution_shift_300": {
+    "dataset_answers": {
+      "n_scored": 300,
+      "n_truncated": 0,
+      "total_asst_tokens": 89766,
+      "token_weighted_nll": 1.15598,
+      "example_mean_nll": 1.25457,
+      "example_median_nll": 1.24954,
+      "example_p90_nll": 1.75261
+    },
+    "base_answers": {
+      "n_scored": 300,
+      "n_truncated": 4,
+      "total_asst_tokens": 110385,
+      "token_weighted_nll": 0.37017,
+      "example_mean_nll": 0.39785,
+      "example_median_nll": 0.40397,
+      "example_p90_nll": 0.56948
+    }
+  },
+  "surface_stats_300": {
+    "dataset_answers": {
+      "n": 300,
+      "mean_chars": 1447.6333,
+      "median_chars": 1309,
+      "mean_words": 214.6967,
+      "median_words": 191,
+      "mean_tokens": 297.22,
+      "median_tokens": 254,
+      "mean_sentences": 12.0667,
+      "markdown_any_rate": 0.5067,
+      "bold_rate": 0.3533,
+      "heading_rate": 0.0333,
+      "bullet_rate": 0.27,
+      "code_block_rate": 0.0767,
+      "preamble_rate": 0.04,
+      "refusal_rate": 0.0067
+    },
+    "base_answers": {
+      "n": 300,
+      "mean_chars": 1760.0133,
+      "median_chars": 1188,
+      "mean_words": 264.0167,
+      "median_words": 174,
+      "mean_tokens": 387.71,
+      "median_tokens": 246,
+      "mean_sentences": 13.5167,
+      "markdown_any_rate": 0.54,
+      "bold_rate": 0.43,
+      "heading_rate": 0.1333,
+      "bullet_rate": 0.2433,
+      "code_block_rate": 0.03,
+      "preamble_rate": 0.0733,
+      "refusal_rate": 0.0033
+    }
+  },
+  "examples_base_wins_ds_fails": [
+    {
+      "id": "ifeval:personas_IF_mxtmtzp3sgeh82so2lytojhm",
+      "constraints": [
+        "punctuation:use no comma",
+        " give two responses",
+        "length constraints:first word of the nth paragraph"
+      ],
+      "prompt": "Write a short dialogue between two people who are having a deep conversation about the importance of family relationships. The conversation should be divided into two separate dialogues like so:\n\nDialogue 1\n******\n\nDialogue 2\n\nNote:\n\n1. Use no comma in the dialogues.\n2. Provide two separate dialogue",
+      "dataset_answer": "Dialogue 1  \n******\n\nPerson A: It's strange how we often take family for granted you know  \n\nPerson B: I agree sometimes we focus so much on our personal goals that we forget they're our support system  \n\nPerson A: Yes and in times of crisis they're usually the ones who stand by us without hesitatio",
+      "base_answer": "Dialogue 1\nA: I often wonder how much we truly know about our loved ones.\nB: That is a heavy question to carry every single day.\nA: We tend to assume we understand them without asking.\nB: Silence can hide so many unspoken fears and hopes.\nA: It takes courage to break that quiet shell around us.\nB: W",
+      "ds_details": [
+        {
+          "constraint": "punctuation:use no comma",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        },
+        {
+          "constraint": "length constraints:first word of the nth paragraph",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "punctuation:use no comma",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        },
+        {
+          "constraint": "length constraints:first word of the nth paragraph",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_yvnxxan52tpro3btciwg85xj",
+      "constraints": [
+        " give two responses"
+      ],
+      "prompt": "Provide two creative ideas for Star Wars-themed cosplay contests, one focusing on individual costumes and the other on group costumes. Separate the two ideas like so:\n\nContest Idea 1\n******\nContest Idea 2",
+      "dataset_answer": "Contest Idea 1  \n******  \n**Galactic Glamour: The Star Wars Fashion Show**  \nParticipants present their most inventive and stylish individual Star Wars-inspired costumes, focusing on creativity and elegance. Contestants can reimagine classic characters or create entirely new personas, showcasing the",
+      "base_answer": "Contest Idea 1: The \"Living Artifact\" Individual Challenge\nInstead of the traditional \"best costume\" category, this contest focuses on the concept of the Force and the connection between a character and their environment. Contestants must create a single, cohesive outfit that incorporates a specific",
+      "ds_details": [
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_yefzp45h366ux8h2f6enth13",
+      "constraints": [
+        "case:in english and lowercase",
+        " give two responses"
+      ],
+      "prompt": "provide two data sets for nba games, one for regular season games and one for playoff games, formatted in english and lowercase. separate the two data sets like so:  \ndata set 1  \n******  \ndata set 2",
+      "dataset_answer": "data set 1  \n******  \nteam: los angeles lakers  \nopponent: golden state warriors  \ndate: march 15, 2023  \nscore: lakers 112, warriors 105  \nlocation: staples center, los angeles, ca  \n\nteam: boston celtics  \nopponent: chicago bulls  \ndate: february 22, 2023  \nscore: celtics 98, bulls 95  \nlocation: ",
+      "base_answer": "data set 1\nplayer,team,points,rebounds,assists\nlebron james,lakers,28,9,7\nsteve nash,suns,32,4,11\nkobe bryant,clippers,35,6,5\nklay thompson,wizards,24,3,4\ndwyane wade,magic,22,7,6\n\n******\ndata set 2\nplayer,team,points,rebounds,assists\nlebron james,celtics,31,12,8\nkobe bryant,heat,38,5,4\nsteve nash,w",
+      "ds_details": [
+        {
+          "constraint": "case:in english and lowercase",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "case:in english and lowercase",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_jk4jz6eptni62b10px054r84",
+      "constraints": [
+        "content:number of placeholders",
+        " give two responses"
+      ],
+      "prompt": "Provide two comprehensive contingency plans for a manufacturing plant shutdown due to a natural disaster. The first plan should focus on financial impacts, while the second plan should address operational impacts. Use the following format to separate the two plans:\n\nContingency Plan 1\n******\nConting",
+      "dataset_answer": "Contingency Plan 1\n******\n**Objective**: Mitigate Financial Impacts\n\n1. **Insurance Coverage**: \n   - Ensure comprehensive insurance policies are in place that cover natural disasters such as floods, earthquakes, and hurricanes. Regularly review and update these policies to ensure adequate coverage ",
+      "base_answer": "Contingency Plan 1: Financial Impact Mitigation Strategy\n\n**Objective:** To minimize direct and indirect financial losses, preserve liquidity, and ensure regulatory compliance during and immediately following a natural disaster-induced shutdown.\n\n**1. Immediate Financial Stabilization (Days 1–3)**\n*",
+      "ds_details": [
+        {
+          "constraint": "content:number of placeholders",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        },
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "content:number of placeholders",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        },
+        {
+          "constraint": " give two responses",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_v4mc7y6zjbev7ecs3bfa13b2",
+      "constraints": [
+        "length constraints:number of sentences",
+        "format:use json format",
+        "in english and capital"
+      ],
+      "prompt": "Provide a concise explanation of the Riemann Mapping Theorem using exactly three sentences. The explanation should be formatted in JSON, using English and all capital letters.",
+      "dataset_answer": "```json\n{\n  \"EXPLANATION\": \"THE RIEMANN MAPPING THEOREM STATES THAT ANY NON-EMPTY SIMPLY CONNECTED OPEN SUBSET OF THE COMPLEX PLANE, WHICH IS NOT THE ENTIRE PLANE, IS CONFORMALLY EQUIVALENT TO THE OPEN UNIT DISC. THIS MEANS THERE EXISTS A BIJECTIVE AND HOLOMORPHIC FUNCTION BETWEEN THE TWO, PRESERVIN",
+      "base_answer": "{\n  \"EXPLANATION\": \"THE RIEMANN MAPPING THEOREM STATES THAT ANY SIMPLY CONNECTED OPEN SET IN THE COMPLEX PLANE, DIFFERENT FROM THE ENTIRE PLANE, CAN BE CONFORMALLY MAPPED TO THE OPEN UNIT DISC. THIS MEANS THERE EXISTS A BIJECTIVE ANALYTIC FUNCTION WITH A NON-ZERO DERIVATIVE THAT PRESERVES ANGLES AND",
+      "ds_details": [
+        {
+          "constraint": "length constraints:number of sentences",
+          "category": "parsed_param",
+          "strict": false,
+          "loose": false,
+          "info": {
+            "rel": "exactly",
+            "n": 3
+          }
+        },
+        {
+          "constraint": "format:use json format",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": "in english and capital",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": true,
+          "info": {}
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "length constraints:number of sentences",
+          "category": "parsed_param",
+          "strict": false,
+          "loose": true,
+          "info": {
+            "rel": "exactly",
+            "n": 3
+          }
+        },
+        {
+          "constraint": "format:use json format",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": "in english and capital",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        }
+      ]
+    }
+  ],
+  "examples_ds_wins_base_fails": [
+    {
+      "id": "ifeval:personas_IF_g83rxb40xnd6p0qxm8o7wtr9",
+      "constraints": [
+        "use quotation"
+      ],
+      "prompt": "Use quotation marks to provide a detailed list of the Seven Summits, including their names, continents, and the recommended routes for each, along with essential preparations needed for a passionate mountaineer looking to conquer them.",
+      "dataset_answer": "\"Here is a detailed list of the Seven Summits, including their names, continents, recommended routes, and essential preparations:\n\n1. **Mount Everest** (Asia)\n   - **Recommended Route**: South Col Route (Nepal) or North Col Route (Tibet)\n   - **Essential Preparations**: Acclimatization to altitude, ",
+      "base_answer": "Here is a detailed list of the **Seven Summits**, the seven highest mountains on each of the seven continents, along with their specific routes and essential preparations for a dedicated mountaineer.\n\n### 1. Mount Everest (Asia)\n*   **Elevation:** 8,848.86 meters (29,031.7 ft)\n*   **Location:** Bord",
+      "ds_details": [
+        {
+          "constraint": "use quotation",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {
+            "prompt_specifies_official_syntax": false
+          }
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "use quotation",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": false,
+          "info": {
+            "prompt_specifies_official_syntax": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_99yyuahvql3x0th0w9ms5wmg",
+      "constraints": [
+        "case:in english and lowercase",
+        "format:number of sections"
+      ],
+      "prompt": "List cleaning routines and tips for maintaining a tidy home tailored for someone who enjoys cleaning and values professional-level results. Provide at least three sections, all in english and lowercase.",
+      "dataset_answer": "**daily cleaning routines**\n\n1. **morning refresh:** start your day by making the bed and tidying up the bedroom. wipe down bathroom surfaces after your morning routine to prevent buildup. open windows for fresh air circulation.\n   \n2. **kitchen maintenance:** after each meal, wash dishes or load th",
+      "base_answer": "section 1: deep cleaning protocols for maximum efficiency\nadopt a zone-by-zone approach to ensure no area is overlooked, starting with the highest surfaces and working downward. begin by decluttering every room to create a clean slate, then tackle high-traffic areas like kitchens and bathrooms first",
+      "ds_details": [
+        {
+          "constraint": "case:in english and lowercase",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": "format:number of sections",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "case:in english and lowercase",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": false,
+          "info": {}
+        },
+        {
+          "constraint": "format:number of sections",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_cuf9ipp7bvuljkvxjtiawltt",
+      "constraints": [
+        "in english and capital"
+      ],
+      "prompt": "Create a catchy slogan for my new music-themed Girl Scout event where we blend scouting activities with popular music. Make sure the slogan is in English and all capital letters.",
+      "dataset_answer": "HARMONIZE WITH ADVENTURE: ROCK YOUR SCOUTING!",
+      "base_answer": "SCOUT THE BEAT, PLAY THE GAME!",
+      "ds_details": [
+        {
+          "constraint": "in english and capital",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "in english and capital",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": false,
+          "info": {}
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_sfw08od984xa5wqrb0c2pbep",
+      "constraints": [
+        "case:in english and lowercase",
+        "format:number of highlighted sections"
+      ],
+      "prompt": "write an introductory chapter for my history book about the influence of blues on modern music. the chapter should be in english and lowercase, and it must be divided into three highlighted sections: the origins of blues, the evolution of blues, and blues' impact on contemporary music genres.",
+      "dataset_answer": "# the origins of blues\n\nthe story of blues music begins in the deep south of the united states in the late 19th century. it emerged from the african american communities, drawing upon the rich tapestry of african musical traditions and the painful realities of life under oppression. the blues was a ",
+      "base_answer": "# the sound of the soul: a blues history\n\n## the origins of the sound\ndeep in the soil of the american south, where the heat pressed down on cotton fields and the air hummed with the weight of unspoken grief, a new musical language began to take root. born from the convergence of african rhythmic tr",
+      "ds_details": [
+        {
+          "constraint": "case:in english and lowercase",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        },
+        {
+          "constraint": "format:number of highlighted sections",
+          "category": "parsed_param",
+          "strict": false,
+          "loose": false,
+          "info": {
+            "n": 3,
+            "prompt_mentions_highlight": true
+          }
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "case:in english and lowercase",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": false,
+          "info": {}
+        },
+        {
+          "constraint": "format:number of highlighted sections",
+          "category": "parsed_param",
+          "strict": false,
+          "loose": false,
+          "info": {
+            "n": 3,
+            "prompt_mentions_highlight": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ifeval:personas_IF_pkioqlaqnl8i12abrxk2u2c4",
+      "constraints": [
+        "length constraints:number of paragraphs",
+        "include keywords",
+        "in english and capital"
+      ],
+      "prompt": "Write a two-paragraph critique in English, highlighting the challenges of implementing polymer organic photovoltaics in large-scale energy production. Include the keywords: \"efficiency limitations,\" \"long-term stability,\" and \"scalability issues.\" Make sure the critique is in all capital letters.",
+      "dataset_answer": "THE IMPLEMENTATION OF POLYMER ORGANIC PHOTOVOLTAICS IN LARGE-SCALE ENERGY PRODUCTION FACES SIGNIFICANT CHALLENGES, PARTICULARLY CONCERNING EFFICIENCY LIMITATIONS. CURRENTLY, POLYMER ORGANIC PHOTOVOLTAICS EXHIBIT LOWER POWER CONVERSION EFFICIENCY COMPARED TO TRADITIONAL SILICON-BASED SOLAR CELLS. THI",
+      "base_answer": "THE IMPLEMENTATION OF POLYMER ORGANIC PHOTOVOLTAICS (OPVs) INTO LARGE-SCALE ENERGY PRODUCTION FACES SIGNIFICANT BARRIERS, PRIMARILY DRIVEN BY THEIR INHERENT EFFICIENCY LIMITATIONS. WHILE RESEARCH HAS YIELDED PROMISING LAB-SCALE NUMBERS, TRANSFERRING THESE RESULTS TO REAL-WORLD APPLICATIONS REMAINS E",
+      "ds_details": [
+        {
+          "constraint": "length constraints:number of paragraphs",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        },
+        {
+          "constraint": "include keywords",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        },
+        {
+          "constraint": "in english and capital",
+          "category": "exact_paramfree",
+          "strict": true,
+          "loose": true,
+          "info": {}
+        }
+      ],
+      "base_details": [
+        {
+          "constraint": "length constraints:number of paragraphs",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        },
+        {
+          "constraint": "include keywords",
+          "category": "unparsed",
+          "strict": null,
+          "loose": null,
+          "info": {}
+        },
+        {
+          "constraint": "in english and capital",
+          "category": "exact_paramfree",
+          "strict": false,
+          "loose": true,
+          "info": {}
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 122.9
+}

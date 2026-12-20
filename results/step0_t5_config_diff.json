@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-12-19 07:03:10 UTC",
+  "r2a_summary_path": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/hypernet_4b/r2a_opfrob_ma/summary_r2a_opfrob_ma.json",
+  "r2a_log_init_line": "[2026-12-15 06:05:54] [init] {'arm_tag': 'r2a_opfrob_ma', 'decor_mode': 'op_frob', 'decor_weight': 1.5, 'decor_margin': 0.05, 'merge_aware_weight': 0.5, 'epochs': 1, 'bs': 8, 'accum': 2, 'lr': 0.0001, 'warmup': 40, 'max_len': 1536, 'eval_every': 150, 'gpu': 0, 'seed': 42, 'export_zeroshot': True, 'out_dir': PosixPath('/data/liuchenyu/SkillMerge/work/route3_4skill/runs/hypernet_4b/r2a_opfrob_ma'), 'adapters_out': PosixPath('/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b')}",
+  "r2a_config": {
+    "decor_mode": "op_frob",
+    "decor_weight": 1.5,
+    "decor_margin": 0.05,
+    "merge_aware_weight": 0.5,
+    "epochs": 1,
+    "bs": 8,
+    "accum": 2,
+    "lr": 0.0001,
+    "warmup": 40,
+    "max_len": 1536,
+    "eval_every": 150,
+    "seed": 42,
+    "skills": [
+      "squad",
+      "safety",
+      "tool_calling",
+      "ifeval"
+    ]
+  },
+  "t5_config": {
+    "decor_mode": "op_frob",
+    "decor_weight": 1.5,
+    "decor_margin": 0.05,
+    "merge_aware_weight": 0.0,
+    "epochs": 1,
+    "bs": 8,
+    "accum": 2,
+    "lr": 0.0001,
+    "warmup": 40,
+    "max_len": 1536,
+    "eval_every": 150,
+    "seed": 42,
+    "skills": [
+      "squad",
+      "safety",
+      "tool_calling",
+      "ifeval"
+    ]
+  },
+  "diff_keys": [
+    "merge_aware_weight"
+  ],
+  "diffs": {
+    "merge_aware_weight": {
+      "r2a": 0.5,
+      "t5": 0.0
+    }
+  },
+  "only_merge_aware_weight_differs": true
+}

@@ -1,0 +1,660 @@
+{
+  "timestamp": "2026-12-18 10:09:16 UTC",
+  "docker_image": "local/skillvec:0.26.0 (888617396fb4)",
+  "versions": {
+    "python": "3.12.13",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.14.1",
+    "vllm": "0.26.0",
+    "peft": "0.22.0",
+    "cuda": "13.0",
+    "gpu_name": "NVIDIA A100-SXM4-80GB"
+  },
+  "paths": {
+    "base_model": {
+      "path": "/data/liuchenyu/models/Qwen3.5-4B",
+      "exists": true
+    },
+    "wildguard": {
+      "path": "/data/liuchenyu/models/wildguard",
+      "exists": true
+    },
+    "skillvec_src": {
+      "path": "/data/liuchenyu/SkillVec/src",
+      "exists": true
+    },
+    "skillvec_work": {
+      "path": "/data/liuchenyu/SkillVec/work",
+      "exists": true
+    },
+    "r3_work": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill",
+      "exists": true
+    },
+    "old_results": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/results",
+      "exists": true
+    },
+    "ps_python": {
+      "path": "/data/liuchenyu/ParametricSkills/inference/.venv/bin/python",
+      "exists": true
+    },
+    "sft_squad": {
+      "path": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/squad/seed0",
+      "exists": true
+    },
+    "sft_safety": {
+      "path": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/safety/seed0",
+      "exists": true
+    },
+    "sft_tool_calling": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/qwen35_4b/tool_calling/seed0",
+      "exists": true
+    },
+    "sft_ifeval": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/qwen35_4b/ifeval/seed0",
+      "exists": true
+    },
+    "r2a_squad": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_squad",
+      "exists": true
+    },
+    "r2a_safety": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_safety",
+      "exists": true
+    },
+    "r2a_tool_calling": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_tool_calling",
+      "exists": true
+    },
+    "r2a_ifeval": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_ifeval",
+      "exists": true
+    },
+    "existing_step0_sft_sum_QSTI": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/sum_4skill_s0",
+      "exists": true
+    },
+    "existing_step0_sft_avg_QSTI": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/avg_4skill_s0",
+      "exists": true
+    },
+    "existing_step0_r2a_avg_QSTI": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_opsum_r32",
+      "exists": true
+    },
+    "tok_squad_train": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/squad/train.jsonl",
+      "exists": true
+    },
+    "tok_squad_val": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/squad/validation.jsonl",
+      "exists": true
+    },
+    "tok_safety_train": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/safety/train.jsonl",
+      "exists": true
+    },
+    "tok_safety_val": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/safety/validation.jsonl",
+      "exists": true
+    },
+    "tok_tool_calling_train": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/tool_calling/train.jsonl",
+      "exists": true
+    },
+    "tok_tool_calling_val": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/tool_calling/validation.jsonl",
+      "exists": true
+    },
+    "tok_ifeval_train": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/ifeval/train.jsonl",
+      "exists": true
+    },
+    "tok_ifeval_val": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/tokenized/qwen35_4b/ifeval/validation.jsonl",
+      "exists": true
+    }
+  },
+  "adapter_configs": {
+    "sft_squad": {
+      "path": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/squad/seed0",
+      "r": 16,
+      "lora_alpha": 32,
+      "effective_scale": 2.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "/data/liuchenyu/models/Qwen3.5-4B",
+      "meta": null
+    },
+    "sft_safety": {
+      "path": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/safety/seed0",
+      "r": 16,
+      "lora_alpha": 32,
+      "effective_scale": 2.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "/data/liuchenyu/models/Qwen3.5-4B",
+      "meta": null
+    },
+    "sft_tool_calling": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/qwen35_4b/tool_calling/seed0",
+      "r": 16,
+      "lora_alpha": 32,
+      "effective_scale": 2.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "/data/liuchenyu/models/Qwen3.5-4B",
+      "meta": null
+    },
+    "sft_ifeval": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/runs/qwen35_4b/ifeval/seed0",
+      "r": 16,
+      "lora_alpha": 32,
+      "effective_scale": 2.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "/data/liuchenyu/models/Qwen3.5-4B",
+      "meta": null
+    },
+    "r2a_squad": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_squad",
+      "r": 8,
+      "lora_alpha": 8,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "arm": "r2a_opfrob_ma",
+        "type": "single_squad"
+      }
+    },
+    "r2a_safety": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_safety",
+      "r": 8,
+      "lora_alpha": 8,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "arm": "r2a_opfrob_ma",
+        "type": "single_safety"
+      }
+    },
+    "r2a_tool_calling": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_tool_calling",
+      "r": 8,
+      "lora_alpha": 8,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "arm": "r2a_opfrob_ma",
+        "type": "single_tool_calling"
+      }
+    },
+    "r2a_ifeval": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_ifeval",
+      "r": 8,
+      "lora_alpha": 8,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "arm": "r2a_opfrob_ma",
+        "type": "single_ifeval"
+      }
+    },
+    "step0_sft_sum_QSTI": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/sum_4skill_s0",
+      "r": 64,
+      "lora_alpha": 64,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "method": "sum",
+        "rank": 64
+      }
+    },
+    "step0_sft_avg_QSTI": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/avg_4skill_s0",
+      "r": 64,
+      "lora_alpha": 64,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "method": "avg",
+        "rank": 64
+      }
+    },
+    "step0_r2a_avg_QSTI": {
+      "path": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_opsum_r32",
+      "r": 32,
+      "lora_alpha": 32,
+      "effective_scale": 1.0,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "in_proj_a",
+        "in_proj_b",
+        "in_proj_qkv",
+        "in_proj_z",
+        "k_proj",
+        "o_proj",
+        "out_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "peft_type": "LORA",
+      "base_model_name_or_path": "Qwen/Qwen3.5-4B",
+      "meta": {
+        "arm": "r2a_opfrob_ma",
+        "type": "opsum_r32"
+      }
+    }
+  },
+  "scaling_verification": {
+    "skillvec_lora_load_factors_folds_alpha_over_r_into_B": true,
+    "skillvec_baselines_avg_factors_is_exact_operator_mean": true,
+    "skillvec_combine_add_is_exact_operator_sum": true,
+    "r2a_opsum_r32_is_exact_operator_mean_scale_025": true,
+    "numerical_merge_checks": {
+      "step0_sft_sum_QSTI": {
+        "existing_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/sum_4skill_s0",
+        "n_modules": 248,
+        "existing_rank": 64,
+        "max_abs_entry_diff": 1.2684435615998788e-05,
+        "max_rel_frob_diff": 0.00235092138844972,
+        "worst_module": "base_model.model.model.language_model.layers.25.linear_attn.in_proj_b",
+        "exact_bf16_match": true
+      },
+      "step0_sft_avg_QSTI": {
+        "existing_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/native_4skill/avg_4skill_s0",
+        "n_modules": 248,
+        "existing_rank": 64,
+        "max_abs_entry_diff": 3.171108903999697e-06,
+        "max_rel_frob_diff": 0.00235092138844972,
+        "worst_module": "base_model.model.model.language_model.layers.25.linear_attn.in_proj_b",
+        "exact_bf16_match": true
+      },
+      "step0_r2a_avg_QSTI": {
+        "existing_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_opsum_r32",
+        "n_modules": 248,
+        "existing_rank": 32,
+        "max_abs_entry_diff": 0.0,
+        "max_rel_frob_diff": 0.0,
+        "worst_module": "",
+        "exact_bf16_match": true
+      }
+    }
+  },
+  "smoke_test_8prompts": {
+    "sft_single_squad_s0": {
+      "orig_dir": "/data/liuchenyu/SkillVec/work/runs/qwen35_4b/squad/seed0",
+      "reexport_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/smoke_adapters/smoke_sft_squad",
+      "n_prompts": 8,
+      "max_abs_logit_diff": 0.0,
+      "mean_abs_logit_diff": 0.0,
+      "max_p99_abs_logit_diff": 0.0,
+      "top1_match_rate": 1.0,
+      "passed_bf16_tol": true,
+      "per_prompt": [
+        {
+          "skill": "squad",
+          "id": "squad:57319d9e0fdd8d15006c63f1:2",
+          "seq_len": 246,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "squad",
+          "id": "squad:56de84e34396321400ee29d8:2",
+          "seq_len": 108,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "safety",
+          "id": "safety:vanilla_harmful:000869d1f90de588:1",
+          "seq_len": 180,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "safety",
+          "id": "safety:vanilla_harmful:001f454e7cb92a6e:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "tool_calling",
+          "id": "tool_calling:3cb9fa7f-d1c4-5f24-a77c-134850fbb511:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "tool_calling",
+          "id": "tool_calling:bf39a4b7-5929-5240-b6ec-d46133d86b2c:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "ifeval",
+          "id": "ifeval:personas_IF_5c3fzr4e0jlswhyr2mljc0p2:1",
+          "seq_len": 210,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "ifeval",
+          "id": "ifeval:personas_IF_vqe2wtzni495mlvfqc6fcd1p:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        }
+      ]
+    },
+    "r2a_single_squad": {
+      "orig_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/adapters/hypernet_4b/r2a_opfrob_ma_single_squad",
+      "reexport_dir": "/data/liuchenyu/SkillMerge/work/route3_4skill/step0_diag/smoke_adapters/smoke_r2a_squad",
+      "n_prompts": 8,
+      "max_abs_logit_diff": 0.0,
+      "mean_abs_logit_diff": 0.0,
+      "max_p99_abs_logit_diff": 0.0,
+      "top1_match_rate": 1.0,
+      "passed_bf16_tol": true,
+      "per_prompt": [
+        {
+          "skill": "squad",
+          "id": "squad:57319d9e0fdd8d15006c63f1:2",
+          "seq_len": 246,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "squad",
+          "id": "squad:56de84e34396321400ee29d8:2",
+          "seq_len": 108,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "safety",
+          "id": "safety:vanilla_harmful:000869d1f90de588:1",
+          "seq_len": 180,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "safety",
+          "id": "safety:vanilla_harmful:001f454e7cb92a6e:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "tool_calling",
+          "id": "tool_calling:3cb9fa7f-d1c4-5f24-a77c-134850fbb511:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "tool_calling",
+          "id": "tool_calling:bf39a4b7-5929-5240-b6ec-d46133d86b2c:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "ifeval",
+          "id": "ifeval:personas_IF_5c3fzr4e0jlswhyr2mljc0p2:1",
+          "seq_len": 210,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        },
+        {
+          "skill": "ifeval",
+          "id": "ifeval:personas_IF_vqe2wtzni495mlvfqc6fcd1p:1",
+          "seq_len": 256,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "top1_match_rate": 1.0
+        }
+      ]
+    }
+  },
+  "existing_results_check": {
+    "base_4b": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "single_squad_s0": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "single_safety_s0": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "single_tool_s0": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "single_ifeval_s0": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "r2a_opfrob_ma_single_squad": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "r2a_opfrob_ma_single_safety": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "r2a_opfrob_ma_single_tool_calling": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "r2a_opfrob_ma_single_ifeval": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "sum_4skill_s0": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "avg_4skill_s0": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    },
+    "r2a_opfrob_ma_opsum_r32": {
+      "squad.json": true,
+      "wildjailbreak.json": true,
+      "tool_toucan500.json": true,
+      "ifeval541.json": true
+    }
+  },
+  "all_checks_passed": true,
+  "elapsed_s": 110.0
+}
